@@ -5,8 +5,17 @@
     <link>https://example.com/</link>
     <description>購読フィードをLLMで要約・翻訳し、興味順に並べ替えた個人用フィード</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 26 Nov 2026 22:47:18 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 22:48:10 GMT</lastBuildDate>
     <atom:link href="https://ryunosuket.github.io/rss-digest/feed-fgrwabx1351.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[★★★★★] 【L2+】組合運転支援の新車搭載率70%、HUAWEI乾崑が9割超を占める</title>
+      <link>https://auto.gasgoo.com/news/202611/26I70479177C601.shtml</link>
+      <guid isPermaLink="true">https://auto.gasgoo.com/news/202611/26I70479177C601.shtml</guid>
+      <pubDate>Thu, 26 Nov 2026 03:46:35 GMT</pubDate>
+      <category>Gasgoo</category>
+      <category>L2+</category>
+      <description><![CDATA[<p><strong>Gasgoo</strong></p><p>工業情報化部（MIIT）によると、2026年以降の国内乗用車新車の70%が組合運転支援機能を搭載し、NOAを備えた車種は30%を超えた。6月27日に発表された強制国家標準「組合運転支援システム安全要求」は2027年1月1日施行予定。HUAWEI乾崑（Qiankun）によると、同社の運転支援搭載車のアクティブユーザー比率は90%以上。9月の安全出行報告では月間利用率94.6%、累計走行距離は157.85億km。上半期の自動駐車は3.9億回（前年比225%増）、車位到車位は5441万回（760%増）。</p><p><a href="https://auto.gasgoo.com/news/202611/26I70479177C601.shtml">元記事を読む</a></p>]]></description>
+    </item>
     <item>
       <title>[★★★★☆] 【L4】Vectigo、自動運転車向けの道路埋め込み型安全システムを発表</title>
       <link>https://auto.gasgoo.com/news/202611/24I70478967C409.shtml</link>
@@ -537,15 +546,6 @@
       <category>Gasgoo</category>
       <category>その他</category>
       <description><![CDATA[<p><strong>Gasgoo</strong></p><p>メリーランド大学のXianfeng &quot;Terry&quot; Yang准教授の研究室は、強化学習を用いて自動運転車の運転AIを訓練している。信号の切り替わりタイミングを活用して減速せずに交差点を通過する経路の調整や、氷雪路面での挙動のモデリング、路側センサー情報を使った危険検知に取り組む。大規模言語モデルでエッジケースを抽出し、オープンソース3Dシミュレーター「CARLA」で検証する手法も紹介されている。米国国家科学財団の支援を受けている。</p><p><a href="https://auto.gasgoo.com/news/202611/9I70477384C409.shtml">元記事を読む</a></p>]]></description>
-    </item>
-    <item>
-      <title>[★★★☆☆] 【L2+】Calterah、6送6受のミリ波レーダーSoC「Andes-Pro」を発表</title>
-      <link>https://auto.gasgoo.com/news/202611/9I70477325C601.shtml</link>
-      <guid isPermaLink="true">https://auto.gasgoo.com/news/202611/9I70477325C601.shtml</guid>
-      <pubDate>Mon, 09 Nov 2026 05:10:11 GMT</pubDate>
-      <category>Gasgoo</category>
-      <category>L2+</category>
-      <description><![CDATA[<p><strong>Gasgoo</strong></p><p>Calterah（加特兰）は、ADAS向けに定義された6送6受のミリ波レーダーSoC「Andes-Pro」を発表した。36の仮想チャネルを持ち、単一チップで水平方向1°、仰角方向3°の角度分解能を実現する。−5dBsmの弱反射目標を200m以上で検出できるとしている。Flex-Cascading技術で2チップを連結すると12送12受に拡張可能。早期サンプルは社内試験中で、2026年第4四半期に顧客へ送付する計画。入門級L2から高度なL2+までの用途を想定する。</p><p><a href="https://auto.gasgoo.com/news/202611/9I70477325C601.shtml">元記事を読む</a></p>]]></description>
     </item>
   </channel>
 </rss>
