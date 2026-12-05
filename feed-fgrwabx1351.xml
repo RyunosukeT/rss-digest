@@ -5,8 +5,62 @@
     <link>https://example.com/</link>
     <description>購読フィードをLLMで要約・翻訳し、興味順に並べ替えた個人用フィード</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 04 Dec 2026 22:46:31 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 22:44:55 GMT</lastBuildDate>
     <atom:link href="https://ryunosuket.github.io/rss-digest/feed-fgrwabx1351.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[★★★★★] 【L4】曹操出行、第2世代Robotaxiを杭州・蘇州で加速　第3世代の原生車両を先行投入</title>
+      <link>https://auto.gasgoo.com/news/202612/4I70480138C601.shtml</link>
+      <guid isPermaLink="true">https://auto.gasgoo.com/news/202612/4I70480138C601.shtml</guid>
+      <pubDate>Fri, 04 Dec 2026 07:04:58 GMT</pubDate>
+      <category>Gasgoo</category>
+      <category>L4</category>
+      <description><![CDATA[<p><strong>Gasgoo</strong></p><p>曹操出行は杭州と蘇州をRoboX戦略の代表都市と定め、第2世代Robotaxiの無人化能力の検証を進める。第2世代車両は7都市・地域に配置され、車両総数は250台を超える。2026年4月には杭州市で無安全員の道路試験の許可を得た。第3世代の原生開発Robotaxiは吉利汽車と共同開発し、2027年の量産、2030年までに累計10万台の配備を計画する。ステアリングと助手席を持たず、60秒の自動交換に対応する。</p><p><a href="https://auto.gasgoo.com/news/202612/4I70480138C601.shtml">元記事を読む</a></p>]]></description>
+    </item>
+    <item>
+      <title>[★★★★★] 【L4】Momenta、長沙で自動運転テスト号牌を取得　Robotaxiの都市は7都市に</title>
+      <link>https://auto.gasgoo.com/news/202612/4I70480116C601.shtml</link>
+      <guid isPermaLink="true">https://auto.gasgoo.com/news/202612/4I70480116C601.shtml</guid>
+      <pubDate>Fri, 04 Dec 2026 04:04:07 GMT</pubDate>
+      <category>Gasgoo</category>
+      <category>L4</category>
+      <description><![CDATA[<p><strong>Gasgoo</strong></p><p>Momentaは11月30日に長沙市の自動運転車テスト号牌を取得したと発表した。上海、蘇州、無錫、深圳、アブダビ、ミュンヘンに続き、Robotaxiの試験・運営都市は7都市となった。HDマップ不要の方式を採用し、車載センサーで路況をリアルタイムに認識する。11月18日にはUberとミュンヘンでRobotaxiの試験運行を開始した。ドイツ連邦自動車交通管理局（KBA）からはドイツ全土のL4試験許可も取得した。量産乗用車とRobotaxiは同じワールドモデル基盤を共用する。</p><p><a href="https://auto.gasgoo.com/news/202612/4I70480116C601.shtml">元記事を読む</a></p>]]></description>
+    </item>
+    <item>
+      <title>[★★★★☆] TIER IV、エージェントAIを用いた自動運転開発フローを発表　NVIDIA Cosmosと連携</title>
+      <link>https://auto.gasgoo.com/news/202612/4I70480145C409.shtml</link>
+      <guid isPermaLink="true">https://auto.gasgoo.com/news/202612/4I70480145C409.shtml</guid>
+      <pubDate>Fri, 04 Dec 2026 07:28:05 GMT</pubDate>
+      <category>Gasgoo</category>
+      <category>その他</category>
+      <description><![CDATA[<p><strong>Gasgoo</strong></p><p>自動運転OSSベンダーのTIER IVは、協調型MLOpsプラットフォーム「Co-MLOps」とNVIDIA技術を組み合わせた、エージェントAI駆動の開発フローを発表した。NVIDIA CosmosとNVIDIA GPUの基盤を用い、データ準備、モデル学習、合成データ生成、車載SoC上での評価・最適化を自動化する。評価ではNVIDIA DRIVE AGX Orinを対象に、プロセッサ・イン・ループ（PILS）シミュレーションで推論遅延や量子化後の精度を測定する。最終的な工学判断はエンジニアが承認する。</p><p><a href="https://auto.gasgoo.com/news/202612/4I70480145C409.shtml">元記事を読む</a></p>]]></description>
+    </item>
+    <item>
+      <title>[★★★★☆] 【L4】WaymoとAMD、大規模自動運転の演算基盤で複数年の戦略提携</title>
+      <link>https://auto.gasgoo.com/news/202612/4I70480143C409.shtml</link>
+      <guid isPermaLink="true">https://auto.gasgoo.com/news/202612/4I70480143C409.shtml</guid>
+      <pubDate>Fri, 04 Dec 2026 07:25:06 GMT</pubDate>
+      <category>Gasgoo</category>
+      <category>L4</category>
+      <description><![CDATA[<p><strong>Gasgoo</strong></p><p>AMDとWaymoは、Waymoの自動運転計算プラットフォームを支える多年期の戦略提携を発表した。WaymoはAMDの組込み向けコンピューティング技術（x86プロセッサを含む）を採用し、知覚、計画、車両のリアルタイム制御を担う。Waymoは運行エリアで、重大な衝突被害の防止において人間ドライバーの最大20倍の安全性を示したとしている。現在、米国15都市で全自動運転の配車サービスを提供している。</p><p><a href="https://auto.gasgoo.com/news/202612/4I70480143C409.shtml">元記事を読む</a></p>]]></description>
+    </item>
+    <item>
+      <title>[★★★★☆] 【L3】図達通（Seyond）、2026年の年間LiDAR生産が100万台を突破　L3向けプラットフォームを投入</title>
+      <link>https://auto.gasgoo.com/news/202612/4I70479986C601.shtml</link>
+      <guid isPermaLink="true">https://auto.gasgoo.com/news/202612/4I70479986C601.shtml</guid>
+      <pubDate>Thu, 03 Dec 2026 23:00:16 GMT</pubDate>
+      <category>Gasgoo</category>
+      <category>L3</category>
+      <description><![CDATA[<p><strong>Gasgoo</strong></p><p>図達通は、2026年の年間LiDAR生産量が設立以来初めて100万台を超えたと発表した。1〜9月の累計出荷は71.98万台。第3四半期の出荷26.89万台のうち、中遠距離の灵雀（Robin）シリーズが20万台超を占めた。灵雀は広汽埃安、伝祺、昊鉑（Hyptec）、蔚来乐道などに配備されている。L3向けには1000線超のプラットフォームを発表し、複数のL3案件で新規定点を獲得した。累計では超遠距離の猎鹰（Falcon）が75万台を出荷している。</p><p><a href="https://auto.gasgoo.com/news/202612/4I70479986C601.shtml">元記事を読む</a></p>]]></description>
+    </item>
+    <item>
+      <title>[★★★☆☆] 【L2+】奇瑞、研究開発の加速と検証の両立を説明　130以上の国・地域で販売する中で</title>
+      <link>https://auto.gasgoo.com/news/202612/4I70480125C601.shtml</link>
+      <guid isPermaLink="true">https://auto.gasgoo.com/news/202612/4I70480125C601.shtml</guid>
+      <pubDate>Fri, 04 Dec 2026 05:07:09 GMT</pubDate>
+      <category>Gasgoo</category>
+      <category>L2+</category>
+      <description><![CDATA[<p><strong>Gasgoo</strong></p><p>第4回中国汽車工業質量大会で、奇瑞のCTO高新華氏が研究開発と検証の取り組みを説明した。運転支援は猎鹰（Falcon）500、700、900の3シリーズを展開し、L1とL4の間でデータとアルゴリズムの連携を探っている。上海と芜湖でRobotaxiの取り組みも行う。研究開発には約200のエージェントを配置し、自社開発のCheryMindモデルを使用する。前期の先行研究は約8カ月、定サンプルから量産までは約33カ月とされる。</p><p><a href="https://auto.gasgoo.com/news/202612/4I70480125C601.shtml">元記事を読む</a></p>]]></description>
+    </item>
     <item>
       <title>[★★★★☆] 【L2】HUAWEI乾崑エコシステム大会2026、搭載車種は26ブランド60車種超に</title>
       <link>https://www.geekcar.com/archives/140595</link>
@@ -492,60 +546,6 @@
       <category>CnEVPost</category>
       <category>その他</category>
       <description><![CDATA[<p><strong>CnEVPost</strong></p><p>LiDARメーカーのHesaiは、取締役会が最大1億ドルの自社株買いを承認したと発表した。香港上場株は11月18日に一時HK$12.00まで下落し、史上安値HK$11.50に近い水準にある。自己資金で賄い、買い戻した株式は消却する方針だ。同社は2026年第3四半期に6四半期連続の黒字を計上し、同四半期に72万9673台のLiDARを出荷した。</p><p><a href="https://cnevpost.com/2026/11/18/hesai-buyback-100-million/">元記事を読む</a></p>]]></description>
-    </item>
-    <item>
-      <title>[★★★★★] 【L2+】NOA強制標準のカウントダウン、次の競争軸はどこか</title>
-      <link>https://auto.gasgoo.com/news/202611/16I70478016C601.shtml</link>
-      <guid isPermaLink="true">https://auto.gasgoo.com/news/202611/16I70478016C601.shtml</guid>
-      <pubDate>Sun, 15 Nov 2026 23:30:00 GMT</pubDate>
-      <category>Gasgoo</category>
-      <category>L2+</category>
-      <description><![CDATA[<p><strong>Gasgoo</strong></p><p>工業情報化部は、組み合わせ運転支援システムの安全要求を定めた強制性国家標準GB 47955-2026を発布し、2027年1月1日から新規に型式認可を申請する車両に強制適用すると明らかにした。中国のL2組み合わせ運転支援に関する初の強制国標。システムは基礎単車線、基礎多車線、領航輔助の3区分に分けられる。NOAは自動車線変更と高速道路の出入口進入が可能だが、実線区間での変更は禁止され、交差点付近では事前に自主変更を終える必要がある。ドライバー状態を段階的に監視し、違反が重なると少なくとも30分間機能を停止する。DSSADデータ記録も必須。2026年8月時点で乗用車約6100万台がL2機能、約1500万台がNOA機能を搭載している。</p><p><a href="https://auto.gasgoo.com/news/202611/16I70478016C601.shtml">元記事を読む</a></p>]]></description>
-    </item>
-    <item>
-      <title>[★★★★☆] 【L2+】黄仁勲退任後のNVIDIA、中国での運転支援チップ事業は短期的に安定か</title>
-      <link>https://auto.gasgoo.com/news/202611/15I70478058C601.shtml</link>
-      <guid isPermaLink="true">https://auto.gasgoo.com/news/202611/15I70478058C601.shtml</guid>
-      <pubDate>Sat, 14 Nov 2026 23:54:26 GMT</pubDate>
-      <category>Gasgoo</category>
-      <category>L2+</category>
-      <description><![CDATA[<p><strong>Gasgoo</strong></p><p>黄仁勲がNVIDIAのCEOを11月12日に退任した。記事によると、2026年1～9月の中国の運転支援ドメインコントローラー向けチップ市場でNVIDIAは30%のシェアを持ち、Orin-X、Orin-N、Thor-Uの合計装機量は183万個に達した。蔚来は2024年に約80万個を調達したとされる。理想汽車は次世代車の中央計算プラットフォームにThorを採用し、小鵬、BYD、広汽昊鉑もThor搭載計画を公表した。2026年初めには、BYDと吉利がDRIVE Hyperionを用いたL4自動運転車の開発を発表した。</p><p><a href="https://auto.gasgoo.com/news/202611/15I70478058C601.shtml">元記事を読む</a></p>]]></description>
-    </item>
-    <item>
-      <title>[★★★★☆] 【L2+】極狐、換電エコシステム「極+時代」を発表　新車2車種を発売、租電価格は5.2万元から</title>
-      <link>https://auto.gasgoo.com/news/202611/14I70477996C107.shtml</link>
-      <guid isPermaLink="true">https://auto.gasgoo.com/news/202611/14I70477996C107.shtml</guid>
-      <pubDate>Sat, 14 Nov 2026 04:15:24 GMT</pubDate>
-      <category>Gasgoo</category>
-      <category>L2+</category>
-      <description><![CDATA[<p><strong>Gasgoo</strong></p><p>極狐（ARCFOX）は11月13日、換電エコシステム「極+時代」を発表し、換電対応の新車2車種を発売した。貝塔T1換電版は車電分離価格が5.2万元と6万元で、CATLの54kWh「巧克力」電池を搭載し、航続距離530km、99秒で自動換電できる。貝塔S3激光換電版は7.88万元で、192ラインLiDARを搭載し、城区NOA、高速NOA、記憶泊車などの運転支援機能に対応する。航続距離は535km。CATLの換電ステーションは今年9月末時点で2,500基超、2027年に6,000基を計画している。</p><p><a href="https://auto.gasgoo.com/news/202611/14I70477996C107.shtml">元記事を読む</a></p>]]></description>
-    </item>
-    <item>
-      <title>[★★★★☆] 【L3】启境GT7 Ultra舒享版、増程・EVの2車種を発売　L3級アーキテクチャ搭載</title>
-      <link>https://www.geekcar.com/archives/140454</link>
-      <guid isPermaLink="true">https://www.geekcar.com/archives/140454</guid>
-      <pubDate>Sat, 14 Nov 2026 21:55:24 GMT</pubDate>
-      <category>GeekCar</category>
-      <category>L3</category>
-      <description><![CDATA[<p><strong>GeekCar</strong></p><p>启境GT7 Ultra舒享版の増程モデルとEVモデルが発売された。両車種ともL3級自動運転向けアーキテクチャを標準搭載し、供電・転向・制動・通信・定位・演算性能・感知・インタラクションの8系統を冗長化する。センサーは36個で、896線デュアル光路LiDARは120m先の高さ14cmの障害物を識別できるとされる。HUAWEI乾崑ADS 5.0.2を搭載し、手勢泊出、園区領航支援、車線レベルナビ、涉水検知を先行搭載する。限時特典価格は増程版22.19万元、EV版23.19万元。</p><p><a href="https://www.geekcar.com/archives/140454">元記事を読む</a></p><p>同じ話題の他の記事:</p><ul><li><a href="https://auto.gasgoo.com/news/202611/13I70477924C107.shtml">启境GT7 Ultra舒享版增程纯电双车上新，限时22.19万起</a>（Gasgoo）</li></ul>]]></description>
-    </item>
-    <item>
-      <title>[★★★★☆] 【L3】問界新M8が37.98万元から発売　WEWA 2.0アーキテクチャでL3級設計</title>
-      <link>https://www.geekcar.com/archives/140445</link>
-      <guid isPermaLink="true">https://www.geekcar.com/archives/140445</guid>
-      <pubDate>Sat, 14 Nov 2026 21:49:59 GMT</pubDate>
-      <category>GeekCar</category>
-      <category>L3</category>
-      <description><![CDATA[<p><strong>GeekCar</strong></p><p>問界新M8が37.98万元から発売された。新たにWEWA 2.0技術アーキテクチャを採用し、全車でL3級自動運転に対応する設計とした。38個の高精度センサーに、896線デュアル光路画像レベルLiDARを含む4基のLiDAR構成と7つの環視高精細カメラを組み合わせ、全天候360°の感知を行う。運転支援機能は全シーンで強化されたとしている。車体寸法は5190×1999×1795mm、ホイールベースは3105mm。</p><p><a href="https://www.geekcar.com/archives/140445">元記事を読む</a></p>]]></description>
-    </item>
-    <item>
-      <title>[★★★★☆] 【L4】バイドゥ、AI仮想世界「ApolloWorld」を発表　仮想走行試験は1日約10万km</title>
-      <link>https://36kr.jp/504326/</link>
-      <guid isPermaLink="true">https://36kr.jp/504326/</guid>
-      <pubDate>Sat, 14 Nov 2026 01:00:57 GMT</pubDate>
-      <category>36Kr Japan</category>
-      <category>L4</category>
-      <description><![CDATA[<p><strong>36Kr Japan</strong></p><p>バイドゥの自動運転部門Apolloは11月3日、自動運転向け世界モデル「ApolloWorld」を初公開した。AIで相互作用可能な交通環境を生成し、カメラ映像とLiDARデータを生成・予測する。交通参加者は自動運転車の動きに応じて行動を変える。仮想都市内でロボタクシーの一連の行程を完了できるとされる。1日約10万kmの仮想走行試験が可能で、安全オペレーター付き試験車1台の約3年分に相当する。Apollo Goは世界28都市で実用化され、累計走行距離は3億5000万km超。</p><p><a href="https://36kr.jp/504326/">元記事を読む</a></p>]]></description>
     </item>
   </channel>
 </rss>
