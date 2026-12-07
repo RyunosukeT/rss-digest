@@ -5,8 +5,35 @@
     <link>https://example.com/</link>
     <description>購読フィードをLLMで要約・翻訳し、興味順に並べ替えた個人用フィード</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 06 Dec 2026 22:46:09 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 22:44:50 GMT</lastBuildDate>
     <atom:link href="https://ryunosuket.github.io/rss-digest/feed-fgrwabx1351.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[★★★★★] 【L3】AUDI E7X、上海でL3公道試験ライセンスを取得　アウディブランド初のL3試験車</title>
+      <link>https://cnevpost.com/2026/12/07/audi-e7x-secures-l3-road-test-license-shanghai/</link>
+      <guid isPermaLink="true">https://cnevpost.com/2026/12/07/audi-e7x-secures-l3-road-test-license-shanghai/</guid>
+      <pubDate>Mon, 07 Dec 2026 11:15:52 GMT</pubDate>
+      <category>CnEVPost</category>
+      <category>L3</category>
+      <description><![CDATA[<p><strong>CnEVPost</strong></p><p>上汽奥迪（SAIC-Audi）の電動SUV「AUDI E7X」が上海でL3条件付き自動運転の公道試験ライセンスを取得した。アウディブランドとして初のL3公道試験車となる。搭載システムはMomentaのR7ワールドモデルを基盤とし、将来のE7X L3派生モデルに展開される予定だが、国の規制開放と認可が前提となる。R7は量産L2++からL3、L4までに対応し、ロボタクシーなどへの拡張も可能とされる。Momentaは本件を同社L3能力のグローバルな初展開と位置付けている。</p><p><a href="https://cnevpost.com/2026/12/07/audi-e7x-secures-l3-road-test-license-shanghai/">元記事を読む</a></p>]]></description>
+    </item>
+    <item>
+      <title>[★★★★★] 【L2+】テスラ、中国でFSD V14の提供を開始　ガードレール接触や交通違反の報告が相次ぐ</title>
+      <link>https://carnewschina.com/2026/12/07/teslas-fsd-v14-rollout-hits-guardrail-scrape-and-traffic-violations-in-china/</link>
+      <guid isPermaLink="true">https://carnewschina.com/2026/12/07/teslas-fsd-v14-rollout-hits-guardrail-scrape-and-traffic-violations-in-china/</guid>
+      <pubDate>Mon, 07 Dec 2026 02:48:16 GMT</pubDate>
+      <category>CarNewsChina</category>
+      <category>L2+</category>
+      <description><![CDATA[<p><strong>CarNewsChina</strong></p><p>テスラは2026年12月5日、中国で運転支援機能（Tesla Assisted Driving、FSD V14）の配信をオーナーに開始した。パッケージ価格は6万4000元。配信直後、早期利用者の車載カメラ映像で、ガードレールへの接触、赤信号での誤作動、違法な車線変更が報告された。自動車評論家の陳震は昼間の試験でガードレールに軽く接触したと述べ、バスレーンの認識や中国の道路標示・交通ルールへの対応に課題があるとした。右折可能な赤信号で停止し続ける事例も確認された。</p><p><a href="https://carnewschina.com/2026/12/07/teslas-fsd-v14-rollout-hits-guardrail-scrape-and-traffic-violations-in-china/">元記事を読む</a></p>]]></description>
+    </item>
+    <item>
+      <title>[★★★☆☆] 【L2+】VW、ゴルフ9に小鵬汽車の電子電気アーキテクチャ採用を検討　EV版には中国開発の技術も候補</title>
+      <link>https://carnewschina.com/2026/12/07/vw-considers-xpengs-e-e-architecture-for-golf-9-china-developed-e-motors-battery-and-tech-for-ev-version-report-says/</link>
+      <guid isPermaLink="true">https://carnewschina.com/2026/12/07/vw-considers-xpengs-e-e-architecture-for-golf-9-china-developed-e-motors-battery-and-tech-for-ev-version-report-says/</guid>
+      <pubDate>Mon, 07 Dec 2026 14:55:56 GMT</pubDate>
+      <category>CarNewsChina</category>
+      <category>L2+</category>
+      <description><![CDATA[<p><strong>CarNewsChina</strong></p><p>独フォルクスワーゲン（VW）は、次世代ガソリン車「ゴルフ9」に、小鵬汽車と共同開発した電子電気（E/E）アーキテクチャの採用を検討していると報じられた。対象は「China Electronic Architecture（CEA）」で、VWグループ中国技術、Cariad Chinaと共同開発された。また、EV版のID. Golfについては、中国で販売するEVで開発された電動モーター、電池、インフォテインメントと並び、ハンズフリー運転の技術も採用候補として検討している。ゴルフ9はMQB Evoを基盤とする。</p><p><a href="https://carnewschina.com/2026/12/07/vw-considers-xpengs-e-e-architecture-for-golf-9-china-developed-e-motors-battery-and-tech-for-ev-version-report-says/">元記事を読む</a></p>]]></description>
+    </item>
     <item>
       <title>[★★★★★] 【L4】曹操出行、第2世代Robotaxiを杭州・蘇州で加速　第3世代の原生車両を先行投入</title>
       <link>https://auto.gasgoo.com/news/202612/4I70480138C601.shtml</link>
@@ -519,33 +546,6 @@
       <category>CarNewsChina</category>
       <category>L3</category>
       <description><![CDATA[<p><strong>CarNewsChina</strong></p><p>北京汽車のブランドStelatoは11月17日、HUAWEIと共同開発したStelato V8ミニバンで、都市間高速道路でL3自動運転システムの実走試験を開始したと発表した。試験は最高速120km/hまでで、事前にシミュレーションや閉鎖コースでの検証を行った。中国では長安汽車と北京汽車が条件付きL3の認可を取得しており、L3・L4の新基準は2027年7月1日に施行予定だ。</p><p><a href="https://carnewschina.com/2026/11/18/the-first-chinese-automaker-began-l3-autopilot-tests-on-highways/">元記事を読む</a></p>]]></description>
-    </item>
-    <item>
-      <title>[★★★★☆] 【L2+】一汽-フォルクスワーゲン ID. AURA L5、予約受付を開始　Journey 6Hチップを搭載</title>
-      <link>https://auto.gasgoo.com/news/202611/17I70478255C109.shtml</link>
-      <guid isPermaLink="true">https://auto.gasgoo.com/news/202611/17I70478255C109.shtml</guid>
-      <pubDate>Tue, 17 Nov 2026 07:30:34 GMT</pubDate>
-      <category>Gasgoo</category>
-      <category>L2+</category>
-      <description><![CDATA[<p><strong>Gasgoo</strong></p><p>一汽-フォルクスワーゲンのID. AURA L5が11月16日に予約を開始した。580 Plus、580 Pro、580 Max（LiDAR版）の3グレードを用意する。運転支援はHorizon RoboticsのJourney 6Hチップ（420TOPS）と192ラインLiDAR、25個の知覚ハードウェアを組み合わせ、ワンステージのエンドツーエンド方式で都市NOA、高速NOA、自動駐車に対応する。コックピットは4nmチップで、CLTCの航続距離は580km。</p><p><a href="https://auto.gasgoo.com/news/202611/17I70478255C109.shtml">元記事を読む</a></p>]]></description>
-    </item>
-    <item>
-      <title>[★★★★☆] 【L2+】エヌビディアの経営混乱で国産チップの好機は広がるか</title>
-      <link>https://auto.gasgoo.com/news/202611/17I70478238C601.shtml</link>
-      <guid isPermaLink="true">https://auto.gasgoo.com/news/202611/17I70478238C601.shtml</guid>
-      <pubDate>Tue, 17 Nov 2026 04:14:22 GMT</pubDate>
-      <category>Gasgoo</category>
-      <category>L2+</category>
-      <description><![CDATA[<p><strong>Gasgoo</strong></p><p>エヌビディアは11月12日、黄仁勳氏が社長・CEO・取締役を辞任し、CFOのColette Kressが暫定CEOに就任したと発表した。盖世汽車研究院のADAS配置データベースによると、2026年1～9月の中国乗用車の智駕ドメインコントローラー（舱駕一体を含む）チップ装機では、華為昇騰610が86.03万枚（シェア14.4%）で首位、地平線征程6Mが78.50万枚（13.2%）、エヌビディアThor-Uが77.67万枚（13%）で続く。メーカー別ではエヌビディアのOrin・Thorシリーズ合計が30.5%。高通、テスラ自研FSD、蔚来自研神璣NX9031も上位に入っている。</p><p><a href="https://auto.gasgoo.com/news/202611/17I70478238C601.shtml">元記事を読む</a></p>]]></description>
-    </item>
-    <item>
-      <title>[★★★☆☆] Hesai（禾賽）、最大1億ドルの自社株買いを発表　香港株は史上安値付近</title>
-      <link>https://cnevpost.com/2026/11/18/hesai-buyback-100-million/</link>
-      <guid isPermaLink="true">https://cnevpost.com/2026/11/18/hesai-buyback-100-million/</guid>
-      <pubDate>Wed, 18 Nov 2026 08:56:55 GMT</pubDate>
-      <category>CnEVPost</category>
-      <category>その他</category>
-      <description><![CDATA[<p><strong>CnEVPost</strong></p><p>LiDARメーカーのHesaiは、取締役会が最大1億ドルの自社株買いを承認したと発表した。香港上場株は11月18日に一時HK$12.00まで下落し、史上安値HK$11.50に近い水準にある。自己資金で賄い、買い戻した株式は消却する方針だ。同社は2026年第3四半期に6四半期連続の黒字を計上し、同四半期に72万9673台のLiDARを出荷した。</p><p><a href="https://cnevpost.com/2026/11/18/hesai-buyback-100-million/">元記事を読む</a></p>]]></description>
     </item>
   </channel>
 </rss>
