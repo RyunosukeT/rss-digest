@@ -5,8 +5,53 @@
     <link>https://example.com/</link>
     <description>購読フィードをLLMで要約・翻訳し、興味順に並べ替えた個人用フィード</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 08 Dec 2026 22:46:50 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 22:46:29 GMT</lastBuildDate>
     <atom:link href="https://ryunosuket.github.io/rss-digest/feed-fgrwabx1351.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[★★★★★] 【L4】軽舟智航、無人物流車の新都市展開を数時間に短縮するL4「HDマップ不要」方案を発表</title>
+      <link>https://auto.gasgoo.com/news/202612/8I70480391C601.shtml</link>
+      <guid isPermaLink="true">https://auto.gasgoo.com/news/202612/8I70480391C601.shtml</guid>
+      <pubDate>Tue, 08 Dec 2026 00:18:39 GMT</pubDate>
+      <category>Gasgoo</category>
+      <category>L4</category>
+      <description><![CDATA[<p><strong>Gasgoo</strong></p><p>軽舟智航は、L4級全場景自動運転ソリューションを発表した。新都市への無人物流車の展開期間は従来の2～3週間から数時間に短縮され、非固定ルートでの配送にも対応する。中核技術は「ワールドモデル＋強化学習」で、L2+の運転支援とL4の無人運転は同一技術ベースとした。HDマップは使わず、車載センサーとSD Proナビで局所の意味地図をリアルタイムに構築する。45億kmの量産データで学習し、複雑な場面の通過性は80%向上したという。金華、蘇州、芜湖、広州で試験運営を始めている。</p><p><a href="https://auto.gasgoo.com/news/202612/8I70480391C601.shtml">元記事を読む</a></p>]]></description>
+    </item>
+    <item>
+      <title>[★★★★★] 【L3】Momenta、L3自動運転へ前進　アウディE7Xが公道テストライセンスを取得</title>
+      <link>https://auto.gasgoo.com/news/202612/8I70480357C601.shtml</link>
+      <guid isPermaLink="true">https://auto.gasgoo.com/news/202612/8I70480357C601.shtml</guid>
+      <pubDate>Mon, 07 Dec 2026 23:40:19 GMT</pubDate>
+      <category>Gasgoo</category>
+      <category>L3</category>
+      <description><![CDATA[<p><strong>Gasgoo</strong></p><p>上汽アウディは、上海市の智能網聯汽車テストと実証の実施弁法に基づく技術評価を通過し、L3級条件付き自動運転の公道テストライセンスを取得したと発表した。対象はアウディE7Xで、Momentaの「R7ワールドモデル」を中核とする。累計220億km超の実道データで学習し、L2++からL3、L4まで同一モデルで対応する。E7XはOTAで12月にR7へ更新する予定である。製品としての準入はまだ得ていない。</p><p><a href="https://auto.gasgoo.com/news/202612/8I70480357C601.shtml">元記事を読む</a></p>]]></description>
+    </item>
+    <item>
+      <title>[★★★★☆] 【L2】蔚来・小鵬・理想、チップ供給懸念に対応　運転支援用チップの生産は正常と説明</title>
+      <link>https://cnevpost.com/2026/12/09/nio-xpeng-li-auto-address-chip-supply-concerns/</link>
+      <guid isPermaLink="true">https://cnevpost.com/2026/12/09/nio-xpeng-li-auto-address-chip-supply-concerns/</guid>
+      <pubDate>Wed, 09 Dec 2026 13:02:30 GMT</pubDate>
+      <category>CnEVPost</category>
+      <category>L2</category>
+      <description><![CDATA[<p><strong>CnEVPost</strong></p><p>蔚来（NIO）、小鵬（XPeng）、理想汽車（Li Auto）の3社は、自社開発の運転支援用チップの生産と供給は正常だと表明した。3社のチップはいずれも米商務省産業安全保障局（BIS）から品目分類（CCATS）の判定を受けたという。米国による先端チップの輸出規制強化が、中国メーカーへの自動運転チップ供給に影響するとの市場懸念への対応である。蔚来は自社チップ「神璣（Shenji）NX9031X」などを挙げている。</p><p><a href="https://cnevpost.com/2026/12/09/nio-xpeng-li-auto-address-chip-supply-concerns/">元記事を読む</a></p>]]></description>
+    </item>
+    <item>
+      <title>[★★★★☆] 南フロリダ大学、悪天候下での自動運転車の安全性を高める仮想シミュレーション基盤を開発</title>
+      <link>https://auto.gasgoo.com/news/202612/8I70480431C409.shtml</link>
+      <guid isPermaLink="true">https://auto.gasgoo.com/news/202612/8I70480431C409.shtml</guid>
+      <pubDate>Tue, 08 Dec 2026 08:34:13 GMT</pubDate>
+      <category>Gasgoo</category>
+      <category>その他</category>
+      <description><![CDATA[<p><strong>Gasgoo</strong></p><p>南フロリダ大学（USF）のRANCS研究所は、キャンパスのデジタルツインを構築した。道路冠水、倒木、車線標示の損傷、標識の偏向や欠落など、ハリケーンに関連する状況を数千通り生成してシミュレーションしている。車両が状況を判断する際の信頼度を評価し、不確実性が高い場合は減速や車間距離の拡大、安全停車を行う。今後は自動車メーカーと共同で、公道投入前の独立した安全評価を行う計画である。</p><p><a href="https://auto.gasgoo.com/news/202612/8I70480431C409.shtml">元記事を読む</a></p>]]></description>
+    </item>
+    <item>
+      <title>[★★★☆☆] 【L2】吉利銀河M8がプラグインハイブリッドSUVとして中国で発売、実走EV航続348km</title>
+      <link>https://carnewschina.com/2026/12/09/geely-galaxy-m8-plug-in-hybrid-suv-launches-in-china-with-348-km-of-real-world-ev-range/</link>
+      <guid isPermaLink="true">https://carnewschina.com/2026/12/09/geely-galaxy-m8-plug-in-hybrid-suv-launches-in-china-with-348-km-of-real-world-ev-range/</guid>
+      <pubDate>Wed, 09 Dec 2026 12:09:51 GMT</pubDate>
+      <category>CarNewsChina</category>
+      <category>L2</category>
+      <description><![CDATA[<p><strong>CarNewsChina</strong></p><p>吉利銀河（Geely Galaxy）のM8（全長5205mm）が中国で発売された。5人乗りのPHEV SUVで、M9の5人乗り版にあたる。発売前の実走テストではEVモードで348.5kmを走行し、公称値の106.3%を記録した。車体はGEA Evoプラットフォームを採用し、エアサスペンションを備える。LiDARを2基搭載し、そのうち1基は運転支援システム「G-ASD G-Pilot H5」の一部とされる。</p><p><a href="https://carnewschina.com/2026/12/09/geely-galaxy-m8-plug-in-hybrid-suv-launches-in-china-with-348-km-of-real-world-ev-range/">元記事を読む</a></p><p>同じ話題の他の記事:</p><ul><li><a href="https://cnevpost.com/2026/12/09/geely-galaxy-launches-m8-suv/">Geely Galaxy launches M8 5-seat plug-in hybrid SUV, expanding flagship lineup</a>（CnEVPost）</li></ul>]]></description>
+    </item>
     <item>
       <title>[★★★★★] 【L2+】メルセデス、MB.OS 2.0.0のOTA配信を開始 Momenta R7ワールドモデルを量産搭載</title>
       <link>https://auto.gasgoo.com/news/202612/7I70480311C601.shtml</link>
@@ -501,51 +546,6 @@
       <category>雷峰网</category>
       <category>L2</category>
       <description><![CDATA[<p><strong>雷峰网</strong></p><p>方程豹（Fang Cheng Bao）は大型6人乗りSUV「钛9」を11月19日に発売した。価格は27.99万元から。最上位版に折りたたみステアリングと全席フラットになるシートを備えた折りたたみスマートコックピットを搭載する。DMSスーパーハイブリッド平台を初搭載し、1.5Tの插混専用エンジンと前後二電動機で総出力400kW、CLTC純電航続距離400km、総航続距離1630km。運転支援は「天神之眼B」を搭載する。</p><p><a href="https://www.leiphone.com/category/transportation/Okzc1pyWcptuTh5J.html">元記事を読む</a></p><p>同じ話題の他の記事:</p><ul><li><a href="https://cnevpost.com/2026/11/19/byd-fang-cheng-bao-launches-tai-9/">BYD Fang Cheng Bao launches its largest SUV Tai 9 with foldable steering wheel on top trim</a>（CnEVPost）</li><li><a href="https://carnewschina.com/2026/11/19/byds-fang-cheng-bao-ti-9-hits-the-market-with-foldable-steering-wheel-and-1630-km-combined-range/">BYD’s Fang Cheng Bao Ti 9 hits the market with foldable steering wheel and 1,630 km combined range [VIDEO]</a>（CarNewsChina）</li></ul>]]></description>
-    </item>
-    <item>
-      <title>[★★★☆☆] BYD、海洋シリーズ初のフラッグシップMPVをティーザー公開　屋根前部にLiDARを搭載</title>
-      <link>https://cnevpost.com/2026/11/20/byd-teases-first-flagship-mpv-ocean-lineup/</link>
-      <guid isPermaLink="true">https://cnevpost.com/2026/11/20/byd-teases-first-flagship-mpv-ocean-lineup/</guid>
-      <pubDate>Fri, 20 Nov 2026 03:33:02 GMT</pubDate>
-      <category>CnEVPost</category>
-      <category>その他</category>
-      <description><![CDATA[<p><strong>CnEVPost</strong></p><p>BYDの海洋（Ocean）シリーズ販売部門の張卓総経理は、同シリーズ初のフラッグシップMPVのティーザーをWeiboで公開し、近日中のデビューを予告した。ティーザー画像では車両の側面形状と、屋根前部に取り付けられたLiDARが確認できる。車名、発売日、主要諸元は公表されていない。BYDのMPVは王朝、海洋、方程豹、凌淮の4ブランドで展開される。</p><p><a href="https://cnevpost.com/2026/11/20/byd-teases-first-flagship-mpv-ocean-lineup/">元記事を読む</a></p><p>同じ話題の他の記事:</p><ul><li><a href="https://carnewschina.com/2026/11/20/byd-teases-new-flagship-mpv-for-ocean-series-potentially-named-whale/">BYD teases new flagship MPV for Ocean Series, potentially named Whale</a>（CarNewsChina）</li></ul>]]></description>
-    </item>
-    <item>
-      <title>[★★★☆☆] 【L2】BYD方程豹（Fang Cheng Bao）、最大のSUV「钛9」を発売　上位版に折りたたみステアリング</title>
-      <link>https://cnevpost.com/2026/11/19/byd-fang-cheng-bao-launches-tai-9/</link>
-      <guid isPermaLink="true">https://cnevpost.com/2026/11/19/byd-fang-cheng-bao-launches-tai-9/</guid>
-      <pubDate>Thu, 19 Nov 2026 13:57:31 GMT</pubDate>
-      <category>CnEVPost</category>
-      <category>L2</category>
-      <description><![CDATA[<p><strong>CnEVPost</strong></p><p>BYDの方程豹は、同ブランド最大のSUV「钛9」を11月19日に発売した。価格は27.99万元から。全長5270mm、ホイールベース3130mmの6人乗りPHEVで、BYDの新DMSスーパーハイブリッド平台を初搭載する。上位版の折りたたみステアリングは0〜180度で折りたたみ、収納は10秒以内。</p><p><a href="https://cnevpost.com/2026/11/19/byd-fang-cheng-bao-launches-tai-9/">元記事を読む</a></p>]]></description>
-    </item>
-    <item>
-      <title>[★★★☆☆] 【L2】方程豹钛9発売、折りたたみステアリングと総航続距離1630km</title>
-      <link>https://carnewschina.com/2026/11/19/byds-fang-cheng-bao-ti-9-hits-the-market-with-foldable-steering-wheel-and-1630-km-combined-range/</link>
-      <guid isPermaLink="true">https://carnewschina.com/2026/11/19/byds-fang-cheng-bao-ti-9-hits-the-market-with-foldable-steering-wheel-and-1630-km-combined-range/</guid>
-      <pubDate>Thu, 19 Nov 2026 13:43:32 GMT</pubDate>
-      <category>CarNewsChina</category>
-      <category>L2</category>
-      <description><![CDATA[<p><strong>CarNewsChina</strong></p><p>方程豹は大型PHEV SUV「钛9」を発売した。3グレードで、価格は27.99万元から。折りたたみステアリングとDMSスーパーハイブリッド平台を搭載。全長5270mm、ホイールベース3130mm。総航続距離は1630km。</p><p><a href="https://carnewschina.com/2026/11/19/byds-fang-cheng-bao-ti-9-hits-the-market-with-foldable-steering-wheel-and-1630-km-combined-range/">元記事を読む</a></p>]]></description>
-    </item>
-    <item>
-      <title>[★★★☆☆] 【L2+】世界の自動車新技術ウォッチ（9月下旬）：BMWがナビとADASを統合した「BMW Maps」を発表</title>
-      <link>https://auto.gasgoo.com/news/202611/18I70478353C601.shtml</link>
-      <guid isPermaLink="true">https://auto.gasgoo.com/news/202611/18I70478353C601.shtml</guid>
-      <pubDate>Wed, 18 Nov 2026 03:28:37 GMT</pubDate>
-      <category>Gasgoo</category>
-      <category>L2+</category>
-      <description><![CDATA[<p><strong>Gasgoo</strong></p><p>BMWは、BMW Operating System Xを搭載する車両向けに「BMW Maps」を発表した。ルート案内、周辺環境、運転支援の状態を中央ディスプレイの単一の3D表示に統合し、Mapboxと共同で開発した。高速道路アシスト2と組み合わせると、最高130km/hでハンズオフ走行が可能で、視線確認による自動車線変更にも対応する。ナビ連動型の都市部半自動運転は、2027年からドイツで先行投入される予定である。</p><p><a href="https://auto.gasgoo.com/news/202611/18I70478353C601.shtml">元記事を読む</a></p>]]></description>
-    </item>
-    <item>
-      <title>[★★★☆☆] 【L4】黄仁勋氏の離任後、NVIDIAの自動車事業はどう変わるか</title>
-      <link>https://auto.gasgoo.com/news/202611/18I70478298C601.shtml</link>
-      <guid isPermaLink="true">https://auto.gasgoo.com/news/202611/18I70478298C601.shtml</guid>
-      <pubDate>Tue, 17 Nov 2026 23:00:47 GMT</pubDate>
-      <category>Gasgoo</category>
-      <category>L4</category>
-      <description><![CDATA[<p><strong>Gasgoo</strong></p><p>NVIDIAの2026会計年度の自動車向け売上は24億ドルで、前年比39%増だったが、全体売上の1.09%にとどまる。自動車事業は、DRIVE AGX Thor、Hyperion開発アーキテクチャ、推論型AIモデルのAlpamayo、Robotaxi向けフルスタック自動運転ソリューションなどで構成される。記事は、黄仁勋氏の辞任後も同事業が同等の資源と戦略的支援を受けられるか、また同社技術を製品計画に組み込んだ自動車メーカーが技術路線を見直す必要があるかを論じている。</p><p><a href="https://auto.gasgoo.com/news/202611/18I70478298C601.shtml">元記事を読む</a></p>]]></description>
     </item>
   </channel>
 </rss>
