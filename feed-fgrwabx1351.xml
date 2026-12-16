@@ -5,8 +5,35 @@
     <link>https://example.com/</link>
     <description>購読フィードをLLMで要約・翻訳し、興味順に並べ替えた個人用フィード</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 15 Dec 2026 22:46:28 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 22:46:38 GMT</lastBuildDate>
     <atom:link href="https://ryunosuket.github.io/rss-digest/feed-fgrwabx1351.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[★★★★★] 【L2+】Rivian、Autonomy+加入者向けにPoint to Point機能を展開</title>
+      <link>https://auto.gasgoo.com/news/202612/15I70481094C409.shtml</link>
+      <guid isPermaLink="true">https://auto.gasgoo.com/news/202612/15I70481094C409.shtml</guid>
+      <pubDate>Tue, 15 Dec 2026 03:59:45 GMT</pubDate>
+      <category>Gasgoo</category>
+      <category>L2+</category>
+      <description><![CDATA[<p><strong>Gasgoo</strong></p><p>Rivianは「Autonomy+」加入者向けにPoint to Point機能の提供を発表した。ドライバー監視下で、目的地までの加速・操舵や信号・交差点への対応を自動で行う。来週から抢先体験プログラム参加者の一部が利用可能となり、2027年中頃にはソフトウェア更新により2025年款以降のR1・R2の全加入者へ拡大する予定。基盤はエンドツーエンドのLarge Driving Modelで、高解像度カメラと360度レーダーを主なセンサーとする。LiDARは試験車と社員車に搭載済みだが、本機能はLiDARに依存しない。</p><p><a href="https://auto.gasgoo.com/news/202612/15I70481094C409.shtml">元記事を読む</a></p>]]></description>
+    </item>
+    <item>
+      <title>[★★★★☆] Empiric Earth、基盤モデル「BADAS 3」の重みを公開</title>
+      <link>https://auto.gasgoo.com/news/202612/15I70481089C409.shtml</link>
+      <guid isPermaLink="true">https://auto.gasgoo.com/news/202612/15I70481089C409.shtml</guid>
+      <pubDate>Tue, 15 Dec 2026 03:50:08 GMT</pubDate>
+      <category>Gasgoo</category>
+      <category>その他</category>
+      <description><![CDATA[<p><strong>Gasgoo</strong></p><p>Empiric Earthは、衝突リスクを予測し最適な回避操作を提案する基盤モデル「BADAS 3」の重みをHugging Faceでオープンウェイトとして公開した。Apache 2.0ライセンスで、技術論文と2つの新しい安全ベンチマークも併せて提供される。実走行映像約11万時間のみで学習し、シミュレーションデータは使用していない。単一前方カメラの2秒の映像から、6.4秒先までの6パターンを推定して回避経路を選ぶ。パラメータ数は10億、約2GBのメモリで50ミリ秒で判断するとしている。Euro NCAPベースの試験ではNVIDIA Alpamayo 2 Superより多くの場面を通過したと報告している。</p><p><a href="https://auto.gasgoo.com/news/202612/15I70481089C409.shtml">元記事を読む</a></p>]]></description>
+    </item>
+    <item>
+      <title>[★★★★☆] 【L4】曹操出行、アブダビで Robotaxi の封鎖道路テストを開始</title>
+      <link>https://auto.gasgoo.com/news/202612/15I70481068C601.shtml</link>
+      <guid isPermaLink="true">https://auto.gasgoo.com/news/202612/15I70481068C601.shtml</guid>
+      <pubDate>Tue, 15 Dec 2026 01:20:14 GMT</pubDate>
+      <category>Gasgoo</category>
+      <category>L4</category>
+      <description><![CDATA[<p><strong>Gasgoo</strong></p><p>曹操出行（Cao Cao Mobility）は、アラブ首長国連邦アブダビでRobotaxiの封鎖道路テストを開始した。2025年11月にアブダビ投資局（ADIO）と覚書を締結し、2026年6月には現地パートナーK2グループと戦略提携していた。国内では第2世代Robotaxiの車両が250台を超え、杭州や蘇州など7都市で運行しているとしている。2026年11月にはアラブ首長国連邦のRAKTAとRobotaxiやRobovanに関する覚書を締結した。搭載センサーや自動化の詳細は記述されていない。</p><p><a href="https://auto.gasgoo.com/news/202612/15I70481068C601.shtml">元記事を読む</a></p>]]></description>
+    </item>
     <item>
       <title>[★★★★☆] 【L2+】テスラ、中国をFSD月額サブスクの提供地域に追加、中国語サイトは依然として一括購入のみ</title>
       <link>https://cnevpost.com/2026/12/14/tesla-site-adds-china-fsd-subscription-regions/</link>
@@ -519,33 +546,6 @@
       <category>CarNewsChina</category>
       <category>L2</category>
       <description><![CDATA[<p><strong>CarNewsChina</strong></p><p>第3世代のBYD Tangが中国で発売された。急速充電に対応し、CLTC航続距離は最大850km。エントリーグレードは18万7800元（約2万8195ドル）から。可変サスペンションや16スピーカーを備え、視覚ベースの運転支援システム「God's Eye C」を搭載する。デザインはDynastyシリーズの新しい言語を採用し、前部には2.5メートルのライトバーを配置する。</p><p><a href="https://carnewschina.com/2026/11/24/new-byd-tang-enters-china-with-up-to-850-km-of-ev-range-at-28195-usd/">元記事を読む</a></p><p>同じ話題の他の記事:</p><ul><li><a href="https://cnevpost.com/2026/11/24/byd-launches-3rd-gen-tang-electric-suv/">BYD launches third-gen Tang electric SUV starting at $28,000 with up to 850 km range</a>（CnEVPost）</li></ul>]]></description>
-    </item>
-    <item>
-      <title>[★★★☆☆] 【L2】吉利銀河M8の予約販売開始　大容量バッテリーを載せた5人乗りの大型PHEV SUV</title>
-      <link>https://carnewschina.com/2026/11/24/geely-galaxy-m8-pre-sale-starts-the-5-seater-m9-with-larger-battery/</link>
-      <guid isPermaLink="true">https://carnewschina.com/2026/11/24/geely-galaxy-m8-pre-sale-starts-the-5-seater-m9-with-larger-battery/</guid>
-      <pubDate>Tue, 24 Nov 2026 14:23:45 GMT</pubDate>
-      <category>CarNewsChina</category>
-      <category>L2</category>
-      <description><![CDATA[<p><strong>CarNewsChina</strong></p><p>吉利銀河（Geely Galaxy）がPHEVの大型SUV「M8」の予約販売を開始した。予約価格は19万9800元から、3グレードで23万5800元まで。ルーフにLiDARを備え、「360 FWD LiDAR Edition」など一部グレードにはLiDARが標準搭載される。全長5205mm、全幅1999mm、全高1800mm、ホイールベース3030mmで、M9と同寸法。2列5人乗りとし、20インチと21インチのホイールを用意する。</p><p><a href="https://carnewschina.com/2026/11/24/geely-galaxy-m8-pre-sale-starts-the-5-seater-m9-with-larger-battery/">元記事を読む</a></p><p>同じ話題の他の記事:</p><ul><li><a href="https://cnevpost.com/2026/11/24/geely-galaxy-starts-pre-sales-m8/">Geely Galaxy starts pre-sales of M8, targeting large 5-seat plug-in hybrid SUV market</a>（CnEVPost）</li></ul>]]></description>
-    </item>
-    <item>
-      <title>[★★★☆☆] 【L2+】上汽MG4に「530從容版」を追加　530km航続を初めて7万元台に</title>
-      <link>https://auto.gasgoo.com/news/202611/23I70478848C107.shtml</link>
-      <guid isPermaLink="true">https://auto.gasgoo.com/news/202611/23I70478848C107.shtml</guid>
-      <pubDate>Mon, 23 Nov 2026 10:10:28 GMT</pubDate>
-      <category>Gasgoo</category>
-      <category>L2+</category>
-      <description><![CDATA[<p><strong>Gasgoo</strong></p><p>上汽MGはMG4に「530從容版」を追加し、メーカー希望小売価格は8万1800元、期間限定の補助価格は7万8800元とした。CATL製の53.9kWhリン酸鉄リチウムイオン電池を搭載し、CLTC航続距離は530km。モーター最大出力は120kW、ピークトルクは250N·m、30%から80%までの急速充電は約20分。Snapdragon 8155、15.6インチの中央制御画面、360度パノラマカメラを備える。上位の530智趣版と比べ、高速NOAと高度なL2運転支援機能が削減されている。</p><p><a href="https://auto.gasgoo.com/news/202611/23I70478848C107.shtml">元記事を読む</a></p>]]></description>
-    </item>
-    <item>
-      <title>[★★★★☆] 【L2+】Xpeng、パリのショールームでNGP搭載車の公開試乗を実施</title>
-      <link>https://carnewschina.com/2026/11/23/xpeng-offers-public-self-driving-rides-in-paris-with-its-tesla-fsd-rival/</link>
-      <guid isPermaLink="true">https://carnewschina.com/2026/11/23/xpeng-offers-public-self-driving-rides-in-paris-with-its-tesla-fsd-rival/</guid>
-      <pubDate>Mon, 23 Nov 2026 13:46:33 GMT</pubDate>
-      <category>CarNewsChina</category>
-      <category>L2+</category>
-      <description><![CDATA[<p><strong>CarNewsChina</strong></p><p>Xpengはパリのショールームで、L03 SUVに搭載した次世代運転支援システム「NGP（Next Generation Pilot）」による市街地走行の公開乗車を、11月20日から28日まで実施している。運転席には安全オペレーターが座る。同社が店舗からNGP乗車を提供するのは初めて。記事はテスラのFSDに対抗するシステムと位置付けている。</p><p><a href="https://carnewschina.com/2026/11/23/xpeng-offers-public-self-driving-rides-in-paris-with-its-tesla-fsd-rival/">元記事を読む</a></p>]]></description>
     </item>
   </channel>
 </rss>
