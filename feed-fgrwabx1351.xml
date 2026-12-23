@@ -5,8 +5,71 @@
     <link>https://example.com/</link>
     <description>購読フィードをLLMで要約・翻訳し、興味順に並べ替えた個人用フィード</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 22 Dec 2026 22:46:40 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 22:45:32 GMT</lastBuildDate>
     <atom:link href="https://ryunosuket.github.io/rss-digest/feed-fgrwabx1351.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[★★★★★] 【L4】Pony.ai、Verne、Uberがベルリンで自動運転ライドを計画　2027年初頭に非商用テスト</title>
+      <link>https://cnevpost.com/2026/12/23/pony-ai-verne-enter-germany-autonomous-rides-berlin-uber/?ref=rss</link>
+      <guid isPermaLink="true">https://cnevpost.com/2026/12/23/pony-ai-verne-enter-germany-autonomous-rides-berlin-uber/?ref=rss</guid>
+      <pubDate>Wed, 23 Dec 2026 08:16:15 GMT</pubDate>
+      <category>CnEVPost</category>
+      <category>L4</category>
+      <description><![CDATA[<p><strong>CnEVPost</strong></p><p>Pony AI、クロアチアのVerne、Uberの3社は、ベルリンで自動運転サービスを展開すると発表した。2027年初頭に非商用の公道テストを開始する予定。Verneは、Pony AIの自動運転技術を用いて車両を運用し、VerneアプリとUberアプリから配車を受け付ける。Verneはドイツ連邦自動車局（KBA）から全国のレベル4公道テスト許可を取得し、ベルリンで道路の地図作成を始めた。当初は市中心部から開始する。</p><p><a href="https://cnevpost.com/2026/12/23/pony-ai-verne-enter-germany-autonomous-rides-berlin-uber/?ref=rss">元記事を読む</a></p>]]></description>
+    </item>
+    <item>
+      <title>[★★★★★] 【L4】小鵬のRobotaxi「小鵬悠游」が一般公開 広州でL4示範運営を開始</title>
+      <link>https://auto.gasgoo.com/news/202612/22I70481811C111.shtml</link>
+      <guid isPermaLink="true">https://auto.gasgoo.com/news/202612/22I70481811C111.shtml</guid>
+      <pubDate>Tue, 22 Dec 2026 02:43:03 GMT</pubDate>
+      <category>Gasgoo</category>
+      <category>L4</category>
+      <description><![CDATA[<p><strong>Gasgoo</strong></p><p>小鵬のRobotaxiサービス「小鵬悠游」が一般公開され、利用者は「小鵬YOYO自動驾驶」ミニプログラムから運営区域内で配車を予約できるようになった。小鵬は2026年10月に広州市のL4示範運営資格を取得し、主運転席には安全員を配置する。内部テストでは5000人超が利用し、1万件以上の注文を処理したという。技術面では、LiDARと高精度地図を使わない純視覚方式を採用し、第2世代VLAを中核とする図霊アーキテクチャがL2運転支援とL4自動運転の両方を支える。小鵬は車両、自動運転ソフトウェア、AI能力を提供し、現地パートナーが車両管理と日常運営を担う。YOYO-01は2027年の発表を予定している。</p><p><a href="https://auto.gasgoo.com/news/202612/22I70481811C111.shtml">元記事を読む</a></p>]]></description>
+    </item>
+    <item>
+      <title>[★★★★☆] 【L2+】Xpeng、XOS 6.4.0を配信　運転支援AIで手動運転時の減速を自動調整</title>
+      <link>https://carnewschina.com/2026/12/23/xpeng-xos-6-4-0-update-in-china-uses-driving-ai-to-slow-cars-in-manual-driving/</link>
+      <guid isPermaLink="true">https://carnewschina.com/2026/12/23/xpeng-xos-6-4-0-update-in-china-uses-driving-ai-to-slow-cars-in-manual-driving/</guid>
+      <pubDate>Wed, 23 Dec 2026 13:56:26 GMT</pubDate>
+      <category>CarNewsChina</category>
+      <category>L2+</category>
+      <description><![CDATA[<p><strong>CarNewsChina</strong></p><p>Xpeng（小鵬汽車）は12月23日、中国で自社開発のTuringチップ搭載車向けにXOS 6.4.0の配信を開始した。主な新機能は適応減速で、運転支援モデルのVLA 2.0が路面を読み取り、アクセルオフ時の回生ブレーキの強さを調整する。対象はG9LとMona L05のUltra SE。NGPと同じAIモデルを使うが、減速のみを担当し、ブレーキとステアリングはドライバーが担う。</p><p><a href="https://carnewschina.com/2026/12/23/xpeng-xos-6-4-0-update-in-china-uses-driving-ai-to-slow-cars-in-manual-driving/">元記事を読む</a></p>]]></description>
+    </item>
+    <item>
+      <title>[★★★★☆] 【L4】ヴァレオ、世界初のAgentics搭載スマートカーを発表 状況をリアルタイムに分析し自律的に行動</title>
+      <link>https://auto.gasgoo.com/news/202612/22I70481885C101.shtml</link>
+      <guid isPermaLink="true">https://auto.gasgoo.com/news/202612/22I70481885C101.shtml</guid>
+      <pubDate>Tue, 22 Dec 2026 10:22:44 GMT</pubDate>
+      <category>Gasgoo</category>
+      <category>L4</category>
+      <description><![CDATA[<p><strong>Gasgoo</strong></p><p>ヴァレオは、2027年1月6〜9日のCES 2027で次世代の「Valeo Agentics」を世界初公開すると発表した。事前にコード化されたシナリオに頼らず、状況をリアルタイムに分析して自律的に行動するとしている。車内と クラウドの両方に組み込まれたAIと、センサー、ハードウェア、演算性能を組み合わせる。展示の「Valeo Pod」は、レーダー、カメラ、LiDAR、マイクを一体化したL4自動運転トラック向けモジュールで、センサーフュージョンにより冗長な360度カバーを実現する。ほかに、消費電力を最大22%下げるとする適応型照明「Just in Light」や、運転者の視線内に表示する「Valeo Panovision」も展示される。</p><p><a href="https://auto.gasgoo.com/news/202612/22I70481885C101.shtml">元記事を読む</a></p>]]></description>
+    </item>
+    <item>
+      <title>[★★★★☆] 【L2】「中国の答え」は世界の智驾で通用するか 海外展開で直面する評価基準と法規の違い</title>
+      <link>https://auto.gasgoo.com/news/202612/22I70481817C601.shtml</link>
+      <guid isPermaLink="true">https://auto.gasgoo.com/news/202612/22I70481817C601.shtml</guid>
+      <pubDate>Tue, 22 Dec 2026 04:24:52 GMT</pubDate>
+      <category>Gasgoo</category>
+      <category>L2</category>
+      <description><![CDATA[<p><strong>Gasgoo</strong></p><p>上汽国際の王瑞副総経理は、ミュンヘンでの試乗でドイツの専門家から「前車に近づきすぎ」との指摘を受けたと述べた。中国では車間距離が短いと割り込まれるが、ドイツでは追い越しの準備と見なされるという。マレーシアでは中国のi-VISTAの手順をそのまま使ったところ多くの車種がPの評価を受け、入門レベルのL2テストに変更された。東南亚の評価規程IVASAは2026年7月に発表された。欧州ではUN R171（DCAS）が2024年9月に発効し、L2に相当する。UN R157は世界初の拘束力のあるL3国際規則である。中東では車内温度が100度を超えることもあり、ハードウェアの耐熱が課題とされる。同社は統一基盤と現地適応の方針を示している。</p><p><a href="https://auto.gasgoo.com/news/202612/22I70481817C601.shtml">元記事を読む</a></p>]]></description>
+    </item>
+    <item>
+      <title>[★★★☆☆] インフィニオン、クアルコムと中央車載コンピューターを開発　提雅智行はエンドツーエンドモデルを公開</title>
+      <link>https://auto.gasgoo.com/news/202612/22I70481901C601.shtml</link>
+      <guid isPermaLink="true">https://auto.gasgoo.com/news/202612/22I70481901C601.shtml</guid>
+      <pubDate>Tue, 22 Dec 2026 13:54:20 GMT</pubDate>
+      <category>Gasgoo</category>
+      <category>その他</category>
+      <description><![CDATA[<p><strong>Gasgoo</strong></p><p>11月上旬の海外自動車技術動向。インフィニオンはクアルコムと技術協定を結び、Snapdragon Rideの参考プラットフォームにマイコンベースのサブシステムを組み込み、中央車載コンピューターの実用化を目指す。提雅智行は複数のエンドツーエンドモデルをオープンソースで公開した。Allegroは運転支援向けに12V/48Vゲートドライバー、無磁気式トルクセンサー、48V電源管理チップを発表した。インフィニオンはRISC-V採用のAURIX RC1も発表している。</p><p><a href="https://auto.gasgoo.com/news/202612/22I70481901C601.shtml">元記事を読む</a></p>]]></description>
+    </item>
+    <item>
+      <title>[★★★☆☆] Cerence、NVIDIA Thor搭載の車載AIボックスを発表　音声と視覚を融合したマルチモーダルAIコックピット</title>
+      <link>https://auto.gasgoo.com/news/202612/22I70481886C409.shtml</link>
+      <guid isPermaLink="true">https://auto.gasgoo.com/news/202612/22I70481886C409.shtml</guid>
+      <pubDate>Tue, 22 Dec 2026 10:25:00 GMT</pubDate>
+      <category>Gasgoo</category>
+      <category>その他</category>
+      <description><![CDATA[<p><strong>Gasgoo</strong></p><p>Cerenceは12月17日、NVIDIA DRIVE AGX Thorをベースにした「AIボックス」上で車載AIのxUIを動かすと発表した。AIボックスはLLMやVLM向けに専用のメモリ帯域と推論性能を提供し、インフォテインメント系と分離する。先進運転支援システム（ADAS）の信号を取り込み、LiDARで道路の輪郭、超音波で駐車場周辺、レーダーで周辺交通の情報を得る設計。車両制御は既存システムが保持する。CES 2027でロボタクシーのデモを展示する予定。</p><p><a href="https://auto.gasgoo.com/news/202612/22I70481886C409.shtml">元記事を読む</a></p>]]></description>
+    </item>
     <item>
       <title>[★★★★★] 【L4】小鵬、L4ロボタクシー「Yoyo」を広州で一般公開</title>
       <link>https://carnewschina.com/2026/12/22/xpeng-officially-launched-yoyo-l4-robotaxi-service-in-china/</link>
@@ -483,69 +546,6 @@
       <category>Gasgoo</category>
       <category>その他</category>
       <description><![CDATA[<p><strong>Gasgoo</strong></p><p>图达通と先导科技集団は12月13日、上海で戦略的協力の覚書に調印した。物理AI向けの多種センサーとセンサーフュージョン技術を共同開発し、智能車両、ロボット、工業自動化などの用途に展開する。图达通は画像レベルのLiDARを手がけ、車載グレードの量産とグローバル供給能力を持つ。先导科技は半導体、新型ディスプレイ、光通信などの分野で光電産業チェーンを展開している。協業は業界顧客の開拓、感知製品の共同開発、物理AIの研究、海外市場の開拓の4方向。</p><p><a href="https://auto.gasgoo.com/news/202612/14I70480976C601.shtml">元記事を読む</a></p>]]></description>
-    </item>
-    <item>
-      <title>[★★★★☆] 【L2】フォルクスワーゲン、カスタムチップ「Lambda 51°」を始動、SoCコスト10〜15%削減を目指す</title>
-      <link>https://auto.gasgoo.com/news/202612/13I70480949C601.shtml</link>
-      <guid isPermaLink="true">https://auto.gasgoo.com/news/202612/13I70480949C601.shtml</guid>
-      <pubDate>Sun, 13 Dec 2026 11:44:28 GMT</pubDate>
-      <category>Gasgoo</category>
-      <category>L2</category>
-      <description><![CDATA[<p><strong>Gasgoo</strong></p><p>フォルクスワーゲングループは12月11日、次世代車向けのカスタムチップ「Lambda 51°」プロジェクトを発表した。ドレスデン透明工場を中心に、ADAS、インフォテインメント、コネクティビティ、AI向けのSoCを開発する。初搭載車は2030年代前半に投入する計画。チップは4種類を開発し、製造は外部委託して台湾のTSMCやドレスデンのESMCを候補とする。潜在用途には自動運転タクシー（ロボタクシー）も含まれる。集団はRivianやHorizon Roboticsとの提携も進めており、SoCコストを10〜15%削減する目標を掲げている。</p><p><a href="https://auto.gasgoo.com/news/202612/13I70480949C601.shtml">元記事を読む</a></p>]]></description>
-    </item>
-    <item>
-      <title>[★★★☆☆] 全新NIO ET5 Touring、公式画像を公開　外観とけん引性能を披露</title>
-      <link>https://cnevpost.com/2026/12/14/nio-releases-official-images-all-new-et5-touring/</link>
-      <guid isPermaLink="true">https://cnevpost.com/2026/12/14/nio-releases-official-images-all-new-et5-touring/</guid>
-      <pubDate>Mon, 14 Dec 2026 04:24:41 GMT</pubDate>
-      <category>CnEVPost</category>
-      <category>その他</category>
-      <description><![CDATA[<p><strong>CnEVPost</strong></p><p>NIOは全新ET5 Touring（ET5T）の公式画像を公開した。12月19日のデビューに先立つ公開となる。分割型ヘッドライト、全幅のテールライト、ルーフボックス「AeroCruise」などが写っている。ルーフにはLiDARを含むセンサーが搭載されている。屋外でダートバイク2台をけん引する画像もあり、けん引性能が示された。今回の刷新で中型から大型のステーションワゴンに位置づけが引き上げられ、12月19日に武漢で開催されるNio Day 2026で正式発表され、予約受付を開始する。</p><p><a href="https://cnevpost.com/2026/12/14/nio-releases-official-images-all-new-et5-touring/">元記事を読む</a></p><p>同じ話題の他の記事:</p><ul><li><a href="https://cnevpost.com/2026/12/14/nio-releases-preview-video-all-new-et5-touring/">Nio releases preview video for all-new ET5 Touring ahead of December 19 Nio Day debut</a>（CnEVPost）</li></ul>]]></description>
-    </item>
-    <item>
-      <title>[★★★★☆] 【L2】Lynk &amp; Co 900L発売、期間限定下取り時価格28.98万元から　千里浩瀚H7と192ラインLiDAR搭載</title>
-      <link>https://auto.gasgoo.com/news/202612/12I70480908C109.shtml</link>
-      <guid isPermaLink="true">https://auto.gasgoo.com/news/202612/12I70480908C109.shtml</guid>
-      <pubDate>Sat, 12 Dec 2026 12:55:54 GMT</pubDate>
-      <category>Gasgoo</category>
-      <category>L2</category>
-      <description><![CDATA[<p><strong>Gasgoo</strong></p><p>吉利グループのLynk &amp; Co（領克）は、大型SUV「900L」を12月12日に中国で発売した。7人乗りの2+2+3レイアウトで、SPA Evoアーキテクチャを採用する。全車に運転支援の千里浩瀚（G-Pilot）H7、700TOPSの演算性能を持つNVIDIA Thor-Uチップ、192ラインLiDARを標準装備し、コックピットにはクアルコム Snapdragon 8797を搭載する。動力は2.0Tエンジンと双電機の四駆で、CLTC EV航続距離は最長430km。期間限定下取り時価格は28.98万〜34.98万元。</p><p><a href="https://auto.gasgoo.com/news/202612/12I70480908C109.shtml">元記事を読む</a></p><p>同じ話題の他の記事:</p><ul><li><a href="https://carnewschina.com/2026/12/13/lynk-co-900l-launched-in-china-with-979-hp-at-43390-usd/">Lynk &amp; Co 900L launched in China with 979 hp at 43,390 USD</a>（CarNewsChina）</li></ul>]]></description>
-    </item>
-    <item>
-      <title>[★★★★★] 【L3】中国初の自動運転車向け専用保険、北京で試行開始　まずは372車種が対象</title>
-      <link>https://36kr.jp/505213/</link>
-      <guid isPermaLink="true">https://36kr.jp/505213/</guid>
-      <pubDate>Sat, 12 Dec 2026 01:00:02 GMT</pubDate>
-      <category>36Kr Japan</category>
-      <category>L3</category>
-      <description><![CDATA[<p><strong>36Kr Japan</strong></p><p>北京で12月8日、中国初の自動運転車向け専用保険の試行が始まった。対象はL2～L4のスマートコネクテッドNEVで、初期は北京汽車、理想汽車、小米汽車、賽力斯、蔚来、吉利、一汽、小鵬のL2自家用車372車種が対象となる。北京汽車のL3車両や、北京市高度自動運転実証区で運行される卓越遠方生活服務のL4車両も補償に加わった。試行には15社の保険会社が参加し、ナビゲーション支援、自動駐車、OTAなども補償対象とする。</p><p><a href="https://36kr.jp/505213/">元記事を読む</a></p>]]></description>
-    </item>
-    <item>
-      <title>[★★★★★] 【L4】西井科技の智能車両42台が稼働開始、混合車隊として初めて上海港の生産システムに参入</title>
-      <link>https://auto.gasgoo.com/news/202612/11I70480742C601.shtml</link>
-      <guid isPermaLink="true">https://auto.gasgoo.com/news/202612/11I70480742C601.shtml</guid>
-      <pubDate>Thu, 10 Dec 2026 23:03:53 GMT</pubDate>
-      <category>Gasgoo</category>
-      <category>L4</category>
-      <description><![CDATA[<p><strong>Gasgoo</strong></p><p>上海港の第3自動化コンテナターミナル「小洋山北作業区西段-I」が12月10日に稼働を開始し、西井科技（Westwell）のスマート車両42台が同時に投入された。無人運転の重載水平輸送車Q-Chassisは埠頭内のコンテナ輸送を担い、磁気ピン不要で導入でき、岸壁クレーンなどと協調する。スマートコネクテッド新エネルギー重卡E-Truckは洋山一期ターミナルと北区ターミナル間を担当する。初期は有人トラックと無人車両を物理的に分離し、その後スマート重卡を混在させて全域混在運用を目指す。</p><p><a href="https://auto.gasgoo.com/news/202612/11I70480742C601.shtml">元記事を読む</a></p>]]></description>
-    </item>
-    <item>
-      <title>[★★★☆☆] 【L2】BYD次世代Dolphinが中国で目撃　欧州風のデザインと急速充電の可能性</title>
-      <link>https://carnewschina.com/2026/12/12/byds-next-gen-dolphin-ev-spotted-in-china-with-a-european-look-and-potential-flash-charging-video/</link>
-      <guid isPermaLink="true">https://carnewschina.com/2026/12/12/byds-next-gen-dolphin-ev-spotted-in-china-with-a-european-look-and-potential-flash-charging-video/</guid>
-      <pubDate>Sat, 12 Dec 2026 15:53:19 GMT</pubDate>
-      <category>CarNewsChina</category>
-      <category>L2</category>
-      <description><![CDATA[<p><strong>CarNewsChina</strong></p><p>次世代BYD Dolphinが中国で試験車として目撃された。外観は欧州向けDolphin G PHEVと共通のデザイン要素を持つ。2027年第2四半期に10万元クラスで発表される見込みで、フラッシュチャージやブレードバッテリー2.0の搭載が予想される。試験車はルーフにLiDARがなく、カメラベースの運転支援システムDiPilot 100 ADS（中国名God's Eye C）が採用される可能性を示している。</p><p><a href="https://carnewschina.com/2026/12/12/byds-next-gen-dolphin-ev-spotted-in-china-with-a-european-look-and-potential-flash-charging-video/">元記事を読む</a></p>]]></description>
-    </item>
-    <item>
-      <title>[★★★★☆] 【L2】吉利、銀河M8をグローバル発売　限定先行価格16.98万元から</title>
-      <link>https://auto.gasgoo.com/news/202612/9I70480589C107.shtml</link>
-      <guid isPermaLink="true">https://auto.gasgoo.com/news/202612/9I70480589C107.shtml</guid>
-      <pubDate>Wed, 09 Dec 2026 13:04:08 GMT</pubDate>
-      <category>Gasgoo</category>
-      <category>L2</category>
-      <description><![CDATA[<p><strong>Gasgoo</strong></p><p>吉利は銀河M8をグローバル発売した。230両駆激光版、360両駆激光版、360両駆旗舰版、330三電機四駆旗舰+版の4モデルで、限定先行価格は16.98万〜21.58万元。全モデルにLiDARと千里浩瀚（G-Pilot）H5運転支援方案、車位到車位領航、全場景泊車補助を標準装備する。53kWhのCATL電池を搭載し、CLTC EV航続距離は最大360km。車体は720°星甲ケージ構造を採用する。</p><p><a href="https://auto.gasgoo.com/news/202612/9I70480589C107.shtml">元記事を読む</a></p>]]></description>
     </item>
   </channel>
 </rss>
