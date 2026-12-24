@@ -5,8 +5,44 @@
     <link>https://example.com/</link>
     <description>購読フィードをLLMで要約・翻訳し、興味順に並べ替えた個人用フィード</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 23 Dec 2026 22:45:32 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 22:47:11 GMT</lastBuildDate>
     <atom:link href="https://ryunosuket.github.io/rss-digest/feed-fgrwabx1351.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[★★★★★] 【L4】小鵬、広州でロボタクシーサービス「小鵬悠遊」を一般向けに開始</title>
+      <link>https://36kr.jp/505690/</link>
+      <guid isPermaLink="true">https://36kr.jp/505690/</guid>
+      <pubDate>Thu, 24 Dec 2026 02:30:55 GMT</pubDate>
+      <category>36Kr Japan</category>
+      <category>L4</category>
+      <description><![CDATA[<p><strong>36Kr Japan</strong></p><p>小鵬汽車（Xpeng）は12月22日、ロボタクシーサービス「小鵬悠遊（XPENG YOYO）」を広州で一般向けに開始したと発表した。利用はWeChatのミニプログラムから予約する。当面はレベル4の実証運行で、運転席にはセーフティドライバーが乗る。車両は旗艦SUV「GX」をベースに、生産ラインで自動運転システムを組み込んで量産する。自社開発チップ「図霊（Turing）」を4基搭載し、実効演算性能は3000TOPS。第2世代のVLAモデルを使い、高精度地図に依存せず走行する。Amapが初のグローバル生態パートナーとなる。</p><p><a href="https://36kr.jp/505690/">元記事を読む</a></p>]]></description>
+    </item>
+    <item>
+      <title>[★★★★★] 【L4】小馬智行、ドイツ全域のL4テスト許可を取得 2027年にベルリンでロボタクシー</title>
+      <link>https://auto.gasgoo.com/news/202612/23I70482001C601.shtml</link>
+      <guid isPermaLink="true">https://auto.gasgoo.com/news/202612/23I70482001C601.shtml</guid>
+      <pubDate>Wed, 23 Dec 2026 08:16:44 GMT</pubDate>
+      <category>Gasgoo</category>
+      <category>L4</category>
+      <description><![CDATA[<p><strong>Gasgoo</strong></p><p>小馬智行（Pony.ai）は、Uber、欧州のモビリティ企業Verneと共にベルリンでロボタクシーを展開すると発表した。第7世代ロボタクシーは、ドイツ連邦自動車交通局（KBA）からドイツ全域のL4自動運転テスト許可を取得した。道路試験は2027年初めに開始し、ベルリン中心部から順次拡大する。2027年にはVerneとUberのアプリで予約できるサービスを始める計画。全国的な許可により、州や市ごとの個別申請は不要になる。</p><p><a href="https://auto.gasgoo.com/news/202612/23I70482001C601.shtml">元記事を読む</a></p>]]></description>
+    </item>
+    <item>
+      <title>[★★★★☆] 【L2+】小鵬、図灵搭載車にXOS 6.4.0を配信　VLA 2.0と自適応減速を追加</title>
+      <link>https://auto.gasgoo.com/news/202612/23I70481965C601.shtml</link>
+      <guid isPermaLink="true">https://auto.gasgoo.com/news/202612/23I70481965C601.shtml</guid>
+      <pubDate>Wed, 23 Dec 2026 03:57:21 GMT</pubDate>
+      <category>Gasgoo</category>
+      <category>L2+</category>
+      <description><![CDATA[<p><strong>Gasgoo</strong></p><p>小鵬汽車は、図灵（Turing）チップ搭載車向けにXOS 6.4.0を分割配信すると発表した。運転支援では図灵VLA 2.0モデルをアップグレードし、都市部NGPの発進応答、車線変更のタイミング、ナビ追従、園区・地下駐車場での障害物回避を改善したという。新機能の「VLA自適応減速」は、手動運転中にアクセルを離した際、実際の道路状況に応じて回生ブレーキの強さを調整する。G9L・MONA L05のUltra/Ultra SE向けに先行し、双Orin-X車にも順次対応する予定。</p><p><a href="https://auto.gasgoo.com/news/202612/23I70481965C601.shtml">元記事を読む</a></p>]]></description>
+    </item>
+    <item>
+      <title>[★★★☆☆] 【L2】BYD、小型トラックT5に急速充電版 10〜70%を8分で充電</title>
+      <link>https://carnewschina.com/2026/12/24/byd-brings-flash-charging-to-light-trucks-with-t5-claiming-10-70-in-8-minutes/</link>
+      <guid isPermaLink="true">https://carnewschina.com/2026/12/24/byd-brings-flash-charging-to-light-trucks-with-t5-claiming-10-70-in-8-minutes/</guid>
+      <pubDate>Thu, 24 Dec 2026 09:13:39 GMT</pubDate>
+      <category>CarNewsChina</category>
+      <category>L2</category>
+      <description><![CDATA[<p><strong>CarNewsChina</strong></p><p>BYDの商用車部門は、小型トラックT5の急速充電（フラッシュチャージ）版を深圳で発表した。第2世代ブレードバッテリーの専用版と1000Vアーキテクチャを採用し、10%から70%まで8分、10%から97%まで15分で充電できる。−20℃では20%から97%まで18分とされる。最高出力は343馬力で、電池はシャシーに一体化されている。運転支援は全グレードで標準装備され、キャブはECE R29の衝突基準に適合するという。</p><p><a href="https://carnewschina.com/2026/12/24/byd-brings-flash-charging-to-light-trucks-with-t5-claiming-10-70-in-8-minutes/">元記事を読む</a></p><p>同じ話題の他の記事:</p><ul><li><a href="https://cnevpost.com/2026/12/24/byd-commercial-vehicles-enter-flash-charging-era/?ref=rss">BYD commercial vehicles enter flash charging era as T5 light truck charges from 10% to 70% in 8 minutes</a>（CnEVPost）</li></ul>]]></description>
+    </item>
     <item>
       <title>[★★★★★] 【L4】Pony.ai、Verne、Uberがベルリンで自動運転ライドを計画　2027年初頭に非商用テスト</title>
       <link>https://cnevpost.com/2026/12/23/pony-ai-verne-enter-germany-autonomous-rides-berlin-uber/?ref=rss</link>
@@ -510,42 +546,6 @@
       <category>Gasgoo</category>
       <category>その他</category>
       <description><![CDATA[<p><strong>Gasgoo</strong></p><p>Empiric Earthは、衝突リスクを予測し最適な回避操作を提案する基盤モデル「BADAS 3」の重みをHugging Faceでオープンウェイトとして公開した。Apache 2.0ライセンスで、技術論文と2つの新しい安全ベンチマークも併せて提供される。実走行映像約11万時間のみで学習し、シミュレーションデータは使用していない。単一前方カメラの2秒の映像から、6.4秒先までの6パターンを推定して回避経路を選ぶ。パラメータ数は10億、約2GBのメモリで50ミリ秒で判断するとしている。Euro NCAPベースの試験ではNVIDIA Alpamayo 2 Superより多くの場面を通過したと報告している。</p><p><a href="https://auto.gasgoo.com/news/202612/15I70481089C409.shtml">元記事を読む</a></p>]]></description>
-    </item>
-    <item>
-      <title>[★★★★☆] 【L4】曹操出行、アブダビで Robotaxi の封鎖道路テストを開始</title>
-      <link>https://auto.gasgoo.com/news/202612/15I70481068C601.shtml</link>
-      <guid isPermaLink="true">https://auto.gasgoo.com/news/202612/15I70481068C601.shtml</guid>
-      <pubDate>Tue, 15 Dec 2026 01:20:14 GMT</pubDate>
-      <category>Gasgoo</category>
-      <category>L4</category>
-      <description><![CDATA[<p><strong>Gasgoo</strong></p><p>曹操出行（Cao Cao Mobility）は、アラブ首長国連邦アブダビでRobotaxiの封鎖道路テストを開始した。2025年11月にアブダビ投資局（ADIO）と覚書を締結し、2026年6月には現地パートナーK2グループと戦略提携していた。国内では第2世代Robotaxiの車両が250台を超え、杭州や蘇州など7都市で運行しているとしている。2026年11月にはアラブ首長国連邦のRAKTAとRobotaxiやRobovanに関する覚書を締結した。搭載センサーや自動化の詳細は記述されていない。</p><p><a href="https://auto.gasgoo.com/news/202612/15I70481068C601.shtml">元記事を読む</a></p>]]></description>
-    </item>
-    <item>
-      <title>[★★★★☆] 【L2+】テスラ、中国をFSD月額サブスクの提供地域に追加、中国語サイトは依然として一括購入のみ</title>
-      <link>https://cnevpost.com/2026/12/14/tesla-site-adds-china-fsd-subscription-regions/</link>
-      <guid isPermaLink="true">https://cnevpost.com/2026/12/14/tesla-site-adds-china-fsd-subscription-regions/</guid>
-      <pubDate>Mon, 14 Dec 2026 06:44:02 GMT</pubDate>
-      <category>CnEVPost</category>
-      <category>L2+</category>
-      <description><![CDATA[<p><strong>CnEVPost</strong></p><p>テスラの英語版サイトは、FSD（Supervised）の月額サブスクリプションを提供する市場に中国を追加した。対象は米国、カナダ、オーストラリア、オランダなど計23市場。規制承認の進捗ページにも中国でFSD（Supervised）が展開されたと記載されている。一方、中国語版サイトにはサブスクのページがなく、車両構成ページでは「Tesla運転支援」パッケージが6万4000元（9540ドル）の一括購入のみ。テスラ中国のカスタマーサービスは、関連する通知を受けていないと回答した。</p><p><a href="https://cnevpost.com/2026/12/14/tesla-site-adds-china-fsd-subscription-regions/">元記事を読む</a></p>]]></description>
-    </item>
-    <item>
-      <title>[★★★★☆] 【L2】智己徐崟氏に聞く：800V、LiDARに続き、全面バイワイヤシャシーがフラッグシップの標準装備へ</title>
-      <link>https://www.leiphone.com/category/transportation/Eg4JfeyaU8kiWcTV.html</link>
-      <guid isPermaLink="true">https://www.leiphone.com/category/transportation/Eg4JfeyaU8kiWcTV.html</guid>
-      <pubDate>Mon, 14 Dec 2026 05:21:00 GMT</pubDate>
-      <category>雷峰网</category>
-      <category>L2</category>
-      <description><![CDATA[<p><strong>雷峰网</strong></p><p>12月10日に予約販売が始まった全新智己LS9 2.0は、特典価格33.98万元で、全車に全面バイワイヤシャシーの「灵蜥数字シャシー」を搭載する。LiDARを3個、NVIDIAのThorチップを採用し、Momentaのワールドモデルを融合した「IM AD ZETA」運転支援システムを初搭載する。同社の徐崟副総経理は、全面バイワイヤシャシーは800V、LiDAR、運転支援と同様に今後普及する標準装備になるとの見方を示した。全長5.3mを超える車両では、後輪転向などにより取り回し性能が向上するという。</p><p><a href="https://www.leiphone.com/category/transportation/Eg4JfeyaU8kiWcTV.html">元記事を読む</a></p>]]></description>
-    </item>
-    <item>
-      <title>[★★★★☆] 图达通と先导科技集団、物理AI向けマルチセンサー融合で戦略提携</title>
-      <link>https://auto.gasgoo.com/news/202612/14I70480976C601.shtml</link>
-      <guid isPermaLink="true">https://auto.gasgoo.com/news/202612/14I70480976C601.shtml</guid>
-      <pubDate>Mon, 14 Dec 2026 01:39:16 GMT</pubDate>
-      <category>Gasgoo</category>
-      <category>その他</category>
-      <description><![CDATA[<p><strong>Gasgoo</strong></p><p>图达通と先导科技集団は12月13日、上海で戦略的協力の覚書に調印した。物理AI向けの多種センサーとセンサーフュージョン技術を共同開発し、智能車両、ロボット、工業自動化などの用途に展開する。图达通は画像レベルのLiDARを手がけ、車載グレードの量産とグローバル供給能力を持つ。先导科技は半導体、新型ディスプレイ、光通信などの分野で光電産業チェーンを展開している。協業は業界顧客の開拓、感知製品の共同開発、物理AIの研究、海外市場の開拓の4方向。</p><p><a href="https://auto.gasgoo.com/news/202612/14I70480976C601.shtml">元記事を読む</a></p>]]></description>
     </item>
   </channel>
 </rss>
