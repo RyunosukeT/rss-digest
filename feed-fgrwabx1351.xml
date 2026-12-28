@@ -5,8 +5,44 @@
     <link>https://example.com/</link>
     <description>購読フィードをLLMで要約・翻訳し、興味順に並べ替えた個人用フィード</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 27 Dec 2026 22:44:39 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 22:45:02 GMT</lastBuildDate>
     <atom:link href="https://ryunosuket.github.io/rss-digest/feed-fgrwabx1351.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[★★★★☆] 【L4】Li Auto元智駕責任者、自動配送車Neolixの技術パートナーに就任</title>
+      <link>https://cnevpost.com/2026/12/28/former-li-auto-smart-driving-chief-joins-neolix/?ref=rss</link>
+      <guid isPermaLink="true">https://cnevpost.com/2026/12/28/former-li-auto-smart-driving-chief-joins-neolix/?ref=rss</guid>
+      <pubDate>Mon, 28 Dec 2026 08:34:04 GMT</pubDate>
+      <category>CnEVPost</category>
+      <category>L4</category>
+      <description><![CDATA[<p><strong>CnEVPost</strong></p><p>Li Autoの元智駕（インテリジェント運転支援）責任者Lang Xianpengが、自動配送車メーカーNeolixの技術パートナーに就任した。技術戦略と研究開発体制を統括し、L4自動運転車100万台の量産を目指す。Langは以前、L2運転支援車100万台の量産に携わった経験があるとされる。現CTOのZhu Fanは自動運転部門を引き続き率いる。物流分野では無人の荷積み・荷降ろしや搬送への応用も検討する。</p><p><a href="https://cnevpost.com/2026/12/28/former-li-auto-smart-driving-chief-joins-neolix/?ref=rss">元記事を読む</a></p>]]></description>
+    </item>
+    <item>
+      <title>[★★★★☆] 【L2+】NIO、車両システムを更新しNWM 3.0を80万人超に提供</title>
+      <link>https://cnevpost.com/2026/12/28/nio-system-updates-nwm-3-0/?ref=rss</link>
+      <guid isPermaLink="true">https://cnevpost.com/2026/12/28/nio-system-updates-nwm-3-0/?ref=rss</guid>
+      <pubDate>Mon, 28 Dec 2026 03:49:56 GMT</pubDate>
+      <category>CnEVPost</category>
+      <category>L2+</category>
+      <description><![CDATA[<p><strong>CnEVPost</strong></p><p>NIOは12月28日、最新の車両システムのOTAアップデートを配信開始し、運転支援機能NWM 3.0（Nio World Model 3.0）を80万人以上のユーザーに提供する。対象はBanyan、Cedar、Cedar Sの3システム搭載車で、ET7も含まれる。NWM 3.0は時空間4D圧縮技術を導入し、旧世代比で車両制御の遅延を54％削減、複雑な場面でのドライバー介入を40％減らしたとしている。Cedar 2.0.0はET9、ES9、新型ES8に適用される。</p><p><a href="https://cnevpost.com/2026/12/28/nio-system-updates-nwm-3-0/?ref=rss">元記事を読む</a></p>]]></description>
+    </item>
+    <item>
+      <title>[★★★★☆] 【L4】Xpeng傘下のXenith、Turingチップ向けに2社と戦略提携</title>
+      <link>https://cnevpost.com/2026/12/28/xpeng-external-supply-partnership-chip-unit/?ref=rss</link>
+      <guid isPermaLink="true">https://cnevpost.com/2026/12/28/xpeng-external-supply-partnership-chip-unit/?ref=rss</guid>
+      <pubDate>Mon, 28 Dec 2026 01:40:14 GMT</pubDate>
+      <category>CnEVPost</category>
+      <category>L4</category>
+      <description><![CDATA[<p><strong>CnEVPost</strong></p><p>小鵬汽車（Xpeng）のチップ事業会社Xenithは、Senior Intelligent DrivingおよびJoyson Electronicsの子会社Joynextと、3社による戦略協力の枠組み協定を締結した。自社開発のTuringチップを基に高算力ドメインコントローラーを共同開発し、L4向けの重量物運搬用フィジカルAIソリューションを投入する計画。Xenithは大規模モデル向けのエッジ側推論チップの外部展開を担う。</p><p><a href="https://cnevpost.com/2026/12/28/xpeng-external-supply-partnership-chip-unit/?ref=rss">元記事を読む</a></p>]]></description>
+    </item>
+    <item>
+      <title>[★★★☆☆] 中国、車両の物理操作スイッチを義務化へ　強制規格GB 4094—2026を公布</title>
+      <link>https://36kr.jp/505760/</link>
+      <guid isPermaLink="true">https://36kr.jp/505760/</guid>
+      <pubDate>Mon, 28 Dec 2026 00:30:20 GMT</pubDate>
+      <category>36Kr Japan</category>
+      <category>その他</category>
+      <description><![CDATA[<p><strong>36Kr Japan</strong></p><p>中国国家市場監督管理総局は、自動車の操作装置・表示に関する強制国家規格GB 4094—2026の公布を承認した。2027年7月1日から施行される。シフト、ワイパー、方向指示器、クラクション、緊急通報などに、車載ディスプレーから独立した物理操作装置の設置を義務付ける。新規の型式認証車は2028年7月1日、既に認証を受けた車種は2029年1月1日から適用される。AEBなど運転支援機能のオフ状態や故障を示す表示マークも新設された。</p><p><a href="https://36kr.jp/505760/">元記事を読む</a></p>]]></description>
+    </item>
     <item>
       <title>[★★★★★] 【L2+】BYD、エントリー向け運転支援「天神之眼C」に都市ナビ機能　中国で約300万台に無償OTA</title>
       <link>https://cnevpost.com/2026/12/27/byd-brings-tesla-fsd-like-city-navigation-to-budget-models/?ref=rss</link>
@@ -510,42 +546,6 @@
       <category>CarNewsChina</category>
       <category>L2</category>
       <description><![CDATA[<p><strong>CarNewsChina</strong></p><p>上汽IMモーターズが、更新版SUV「LS9 EREV」を中国で発売した。メーカー希望小売価格は33万9800〜38万9800元で、12月18日から2027年1月17日までの注文には2万元の現金割引が適用される。記事タイトルによると、LiDARを3基搭載する。1.5Lターボエンジンは発電専用。ホイールベースは3160mmで、従来型と変わらない。</p><p><a href="https://carnewschina.com/2026/12/18/updated-im-ls9-erev-suv-launched-in-china-from-47700-usd-with-three-lidars/">元記事を読む</a></p>]]></description>
-    </item>
-    <item>
-      <title>[★★★☆☆] 東風日産NX7、発売20日でN系列の受注記録を更新 現車5000台は2時間で完売</title>
-      <link>https://auto.gasgoo.com/news/202612/17I70481304C107.shtml</link>
-      <guid isPermaLink="true">https://auto.gasgoo.com/news/202612/17I70481304C107.shtml</guid>
-      <pubDate>Thu, 17 Dec 2026 04:22:42 GMT</pubDate>
-      <category>Gasgoo</category>
-      <category>その他</category>
-      <description><![CDATA[<p><strong>Gasgoo</strong></p><p>東風日産はNX7が発売20日でN系列の新エネルギー車の受注記録をすべて更新し、発売前に準備した5000台の現車が2時間で売り切れたと発表した。NX7は11月27日の広州モーターショーで発売。320 Pro、320 Max、320 Ultra LiDAR版の3グレードがあり、限定特典価格は11.99万～13.99万元。全系CATL製40.9kWhバッテリーを搭載し、CLTCのEV航続距離は320km。予約では8割超がUltra LiDAR版を選んだ。</p><p><a href="https://auto.gasgoo.com/news/202612/17I70481304C107.shtml">元記事を読む</a></p>]]></description>
-    </item>
-    <item>
-      <title>[★★★☆☆] 【L2+】比亚迪・海豹08にOTA、AIエージェント「迪迪虾」と運転支援の改善を追加</title>
-      <link>https://auto.gasgoo.com/news/202612/17I70481294C601.shtml</link>
-      <guid isPermaLink="true">https://auto.gasgoo.com/news/202612/17I70481294C601.shtml</guid>
-      <pubDate>Thu, 17 Dec 2026 03:23:32 GMT</pubDate>
-      <category>Gasgoo</category>
-      <category>L2+</category>
-      <description><![CDATA[<p><strong>Gasgoo</strong></p><p>比亜迪は海豹08向けに新たなOTAアップデートを配信開始した。新機能17項目と体験改善14項目を含み、バージョン番号と配信バッチは未公開。目玉のAIエージェント「迪迪虾」は、AI空間・人設・スキルの3部で構成される。生態、ナビ、映像、車両Q&amp;A、車両制御の5つの専門エージェントを持つ。運転支援では、ガーディアンモードに高リスク事象の分析を追加。領航支援に保守的な車線変更スタイルを追加し、狭い駐車枠で降車後に自動で駐車する「下車泊入」シーンを新設した。</p><p><a href="https://auto.gasgoo.com/news/202612/17I70481294C601.shtml">元記事を読む</a></p>]]></description>
-    </item>
-    <item>
-      <title>[★★★★★] 【L4】萝卜快跑、ドバイで3地区を追加し運営範囲を200平方キロメートルに拡大</title>
-      <link>https://auto.gasgoo.com/news/202612/16I70481222C601.shtml</link>
-      <guid isPermaLink="true">https://auto.gasgoo.com/news/202612/16I70481222C601.shtml</guid>
-      <pubDate>Wed, 16 Dec 2026 08:21:24 GMT</pubDate>
-      <category>Gasgoo</category>
-      <category>L4</category>
-      <description><![CDATA[<p><strong>Gasgoo</strong></p><p>萝卜快跑はドバイで新たにJLT、Dubai Hills、Al Barshaの3地区を追加し、運営範囲を200平方キロメートルに拡大した。運営時間は7時〜23時に延長された。今年3月からドバイで無人運転の商用出行サービスを開始し、2026年初めにはドバイ初の全無人運転テスト許可を取得して、当地最大規模の全無人車両隊を構築したという。香港では右舵左行の全無人運転テストの承認を得ている。</p><p><a href="https://auto.gasgoo.com/news/202612/16I70481222C601.shtml">元記事を読む</a></p>]]></description>
-    </item>
-    <item>
-      <title>[★★★★☆] 【L2】阿維塔の運転支援総監に長線智能の梁鋒華総経理　長安の自社開発体制から人事異動</title>
-      <link>https://www.leiphone.com/category/transportation/jWvxKS7EEZMBrKcL.html</link>
-      <guid isPermaLink="true">https://www.leiphone.com/category/transportation/jWvxKS7EEZMBrKcL.html</guid>
-      <pubDate>Thu, 17 Dec 2026 10:33:00 GMT</pubDate>
-      <category>雷峰网</category>
-      <category>L2</category>
-      <description><![CDATA[<p><strong>雷峰网</strong></p><p>雷峰网（新智驾・PHYAI）によると、長線智能の梁鋒華総経理が数か月前に職位異動し、阿維塔の運転支援総監に就任した。長線智能は2023年2月に長安汽車とHorizon Roboticsが各45%出資して設立された、長安の運転支援ソフトウェアの自社開発主体。2025年末に長安は智能化研究院などを長安科技へ統合し、自社開発の運転支援システムは「天枢领航」と発表した。阿維塔の運転支援はHUAWEIのADSが主導している。2026年12月の公告では天枢科技への増資上限は80億元とされた。</p><p><a href="https://www.leiphone.com/category/transportation/jWvxKS7EEZMBrKcL.html">元記事を読む</a></p>]]></description>
     </item>
   </channel>
 </rss>
