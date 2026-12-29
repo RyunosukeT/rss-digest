@@ -5,8 +5,71 @@
     <link>https://example.com/</link>
     <description>購読フィードをLLMで要約・翻訳し、興味順に並べ替えた個人用フィード</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 28 Dec 2026 22:45:02 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 22:45:24 GMT</lastBuildDate>
     <atom:link href="https://ryunosuket.github.io/rss-digest/feed-fgrwabx1351.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[★★★★★] 【L4】華能集団・XCMG、無人の電動鉱山トラックを300台に拡大 6分で電池交換</title>
+      <link>https://carnewschina.com/2026/12/29/xcmg-300-cabless-electric-mining-trucks-inner-mongolia/</link>
+      <guid isPermaLink="true">https://carnewschina.com/2026/12/29/xcmg-300-cabless-electric-mining-trucks-inner-mongolia/</guid>
+      <pubDate>Tue, 29 Dec 2026 04:25:01 GMT</pubDate>
+      <category>CarNewsChina</category>
+      <category>L4</category>
+      <description><![CDATA[<p><strong>CarNewsChina</strong></p><p>華能集団（China Huaneng）とXCMGは、内モンゴルの義岷露天炭鉱で自動運転の電動鉱山トラックを300台に拡大した。12月1日に新たに100台が運用を開始した。運転台のない「ZNK95」を使用し、前部のLFP電池は6分未満で交換できる。積載量は最大90トン、最高速度は50km/h、満載時の航続距離は約60kmとされる。華為（ファーウェイ）と国家電網の智能車聯網公司も計画に参画している。</p><p><a href="https://carnewschina.com/2026/12/29/xcmg-300-cabless-electric-mining-trucks-inner-mongolia/">元記事を読む</a></p>]]></description>
+    </item>
+    <item>
+      <title>[★★★★★] 【L4】中国WeRide、右ハンドルのロボタクシーを量産開始 シンガポール・香港に先行投入</title>
+      <link>https://36kr.jp/505687/</link>
+      <guid isPermaLink="true">https://36kr.jp/505687/</guid>
+      <pubDate>Tue, 29 Dec 2026 03:00:30 GMT</pubDate>
+      <category>36Kr Japan</category>
+      <category>L4</category>
+      <description><![CDATA[<p><strong>36Kr Japan</strong></p><p>文遠知行（WeRide）は12月18日、右ハンドルのロボタクシー「GXR」の量産ラインオフを発表した。自動運転システムを生産ラインで組み込んで量産した右ハンドル仕様は世界初とされる。吉利グループ傘下の遠程汽車と共同開発し、左右ハンドル車で自動運転アルゴリズムと車両制御ファームウエアを共通化した。まずシンガポールと香港に導入し、2027年に200〜300台、2032年には数万台規模を見込む。日本、英国、オーストラリアへの展開も計画している。</p><p><a href="https://36kr.jp/505687/">元記事を読む</a></p>]]></description>
+    </item>
+    <item>
+      <title>[★★★★☆] 【L2+】BYD、エントリー向け運転支援「DiPilot 100」にシティNOAを無料追加 中国の運転支援で価格競争激化</title>
+      <link>https://carnewschina.com/2026/12/29/byd-free-update-sparks-china-adas-war-tesla-xpeng-huawei/</link>
+      <guid isPermaLink="true">https://carnewschina.com/2026/12/29/byd-free-update-sparks-china-adas-war-tesla-xpeng-huawei/</guid>
+      <pubDate>Tue, 29 Dec 2026 06:05:03 GMT</pubDate>
+      <category>CarNewsChina</category>
+      <category>L2+</category>
+      <description><![CDATA[<p><strong>CarNewsChina</strong></p><p>BYDは12月27日のOTAアップデートで、エントリー向け運転支援システム「DiPilot 100」（中国名God's Eye C）にシティNOA（都市部ナビ支援）を追加した。LiDARを搭載しない車両を含む300万台以上の既存車が対象で、生涯無料で提供される。配信は2027年2月まで3回に分けて行われ、Seagull（6万5900元）も含まれる。Xpengは2027年第2四半期に有料サブスクリプションを開始する計画で、Teslaは中国で運転支援ソフトを6万4000元の買い切りで販売している。</p><p><a href="https://carnewschina.com/2026/12/29/byd-free-update-sparks-china-adas-war-tesla-xpeng-huawei/">元記事を読む</a></p>]]></description>
+    </item>
+    <item>
+      <title>[★★★★☆] 【L4】元理想汽車の運転支援トップ郎咸朋氏、新石器に加入 L4物流無人車の拡大を担う</title>
+      <link>https://auto.gasgoo.com/news/202612/28I70482307C601.shtml</link>
+      <guid isPermaLink="true">https://auto.gasgoo.com/news/202612/28I70482307C601.shtml</guid>
+      <pubDate>Mon, 28 Dec 2026 05:02:06 GMT</pubDate>
+      <category>Gasgoo</category>
+      <category>L4</category>
+      <description><![CDATA[<p><strong>Gasgoo</strong></p><p>新石器（Neolix）は、元理想汽車の郎咸朋氏が技術パートナーとして加入し、技術戦略と研究開発体制を統括すると発表した。郎氏は理想汽車で、高精地図方式から無図方式、「エンドツーエンド＋VLM」の双システム方式、VLAドライバー大規模モデル方式まで、5世代の技術方式を率いた。新石器は20以上の国・地域でL4無人物流車を商業運営し、総運行距離は3億km超。2027年に海外で1万台超の納入を計画している。</p><p><a href="https://auto.gasgoo.com/news/202612/28I70482307C601.shtml">元記事を読む</a></p>]]></description>
+    </item>
+    <item>
+      <title>[★★★★☆] 【L4】小鵬、半導体子会社「極睿智芯」を発表 斯年智駕・均聯智行と戦略提携</title>
+      <link>https://auto.gasgoo.com/news/202612/28I70482292C601.shtml</link>
+      <guid isPermaLink="true">https://auto.gasgoo.com/news/202612/28I70482292C601.shtml</guid>
+      <pubDate>Mon, 28 Dec 2026 01:42:11 GMT</pubDate>
+      <category>Gasgoo</category>
+      <category>L4</category>
+      <description><![CDATA[<p><strong>Gasgoo</strong></p><p>小鵬汽車グループは、半導体子会社「極睿智芯」を公式発表し、斯年智駕、均聯智行との3社による戦略提携の枠組み協定を締結したと明らかにした。3社は小鵬のTuring AIチップを基盤に、重載用途向けの高算力ドメインコントローラーとL4級の重載フィジカルAIソリューションを共同開発する。Turing AIチップは単体で750 TOPSの有効演算性能を持ち、最大300億パラメータの大規模モデルを端末側で動かせる。フォルクスワーゲングループは、Turing AIチップと第2世代VLAの対外協業における初搭載顧客である。</p><p><a href="https://auto.gasgoo.com/news/202612/28I70482292C601.shtml">元記事を読む</a></p>]]></description>
+    </item>
+    <item>
+      <title>[★★★☆☆] 【L2】奇瑞、ガソリン車の「艾瑞泽7」を復活投入 上位グレードにL2運転支援を搭載</title>
+      <link>https://auto.gasgoo.com/news/202612/29I70482344C107.shtml</link>
+      <guid isPermaLink="true">https://auto.gasgoo.com/news/202612/29I70482344C107.shtml</guid>
+      <pubDate>Mon, 28 Dec 2026 17:14:42 GMT</pubDate>
+      <category>Gasgoo</category>
+      <category>L2</category>
+      <description><![CDATA[<p><strong>Gasgoo</strong></p><p>奇瑞汽車は、停止していた「全新艾瑞泽7」をガソリン車3モデルで発売した。指導価格は7万3900〜8万9900元、限定価格は6万9900元から。1.5Tエンジンの最大出力は115kW、WLTC燃費は6.2L/100km。上位モデルはL2の運転支援としてACC、BSD、AEBを搭載する。上位グレードの15.6インチセンターディスプレイはSnapdragon 8155を採用し、全車に540°全景透視シャシーを備える。</p><p><a href="https://auto.gasgoo.com/news/202612/29I70482344C107.shtml">元記事を読む</a></p>]]></description>
+    </item>
+    <item>
+      <title>[★★★☆☆] 【L2】BYD騰勢N8、累計1万台目が生産ラインを出る</title>
+      <link>https://auto.gasgoo.com/news/202612/28I70482301C109.shtml</link>
+      <guid isPermaLink="true">https://auto.gasgoo.com/news/202612/28I70482301C109.shtml</guid>
+      <pubDate>Mon, 28 Dec 2026 03:24:05 GMT</pubDate>
+      <category>Gasgoo</category>
+      <category>L2</category>
+      <description><![CDATA[<p><strong>Gasgoo</strong></p><p>BYDの高級ブランド騰勢（Denza）は、中大型5人乗りSUV「N8」の1万台目が12月26日に生産されたと発表した。11月12日の発売後44日での達成となる。EVとPHEVの2種類、計6モデルで、価格は26.99〜32.99万元。EVの最上位版は130.15kWhの第2世代ブレードバッテリーを搭載し、CLTC航続距離は1003kmとされる。3モーター4輪駆動版の総合出力は890kWで、後輪操舵やデュアルチャンバー式エアサスとともに、運転支援システム「天神之眼5.0」を全車に標準装備する。</p><p><a href="https://auto.gasgoo.com/news/202612/28I70482301C109.shtml">元記事を読む</a></p>]]></description>
+    </item>
     <item>
       <title>[★★★★☆] 【L4】Li Auto元智駕責任者、自動配送車Neolixの技術パートナーに就任</title>
       <link>https://cnevpost.com/2026/12/28/former-li-auto-smart-driving-chief-joins-neolix/?ref=rss</link>
@@ -483,69 +546,6 @@
       <category>雷峰网</category>
       <category>その他</category>
       <description><![CDATA[<p><strong>雷峰网</strong></p><p>TSMC中国の羅鎮球総経理は地平線技術生態大会で、征程シリーズの年間出荷が500万個、そのうち中高級の運転支援チップが180万個で前年比5倍だと述べた。車載グレードのN7A、N5A、N4Aなどのプロセス状況を紹介し、2030年の半導体市場が1.5兆ドルに達するとの見通しを示した。</p><p><a href="https://www.leiphone.com/category/transportation/Z12jJXY7K2c1V6FY.html">元記事を読む</a></p><p>同じ話題の他の記事:</p><ul><li><a href="https://auto.gasgoo.com/news/202612/19I70481591C601.shtml">台积电罗镇球：N4A预计2026年底就绪</a>（Gasgoo）</li></ul>]]></description>
-    </item>
-    <item>
-      <title>[★★★☆☆] 【L2】上汽フォルクスワーゲン・傅強：科技と品質の交差点に立つ</title>
-      <link>https://www.leiphone.com/category/transportation/jSUFLtmvnBne4Ccj.html</link>
-      <guid isPermaLink="true">https://www.leiphone.com/category/transportation/jSUFLtmvnBne4Ccj.html</guid>
-      <pubDate>Sun, 20 Dec 2026 03:48:00 GMT</pubDate>
-      <category>雷峰网</category>
-      <category>L2</category>
-      <description><![CDATA[<p><strong>雷峰网</strong></p><p>上汽フォルクスワーゲンの傅強氏は、ID.シリーズを通じた智能化の転換を振り返った。2022年に地平線を戦略パートナーに選び、2023年に合弁会社の酷睿程を設立したとする。地平線が100TOPS超の車載グレードチップを前装量産している点を選定理由に挙げた。</p><p><a href="https://www.leiphone.com/category/transportation/jSUFLtmvnBne4Ccj.html">元記事を読む</a></p>]]></description>
-    </item>
-    <item>
-      <title>[★★★☆☆] 【L2+】2つの旗艦の後、華境は何に答えるのか</title>
-      <link>https://auto.gasgoo.com/news/202612/19I70481590C107.shtml</link>
-      <guid isPermaLink="true">https://auto.gasgoo.com/news/202612/19I70481590C107.shtml</guid>
-      <pubDate>Sat, 19 Dec 2026 03:41:50 GMT</pubDate>
-      <category>Gasgoo</category>
-      <category>L2+</category>
-      <description><![CDATA[<p><strong>Gasgoo</strong></p><p>華境S五座版が下取り時価格17.68万〜19.48万元で発売された。全グレードにHUAWEIの乾崑（Qiankun）技術を標準装備する。先行する華境S六座版は交付台数が5万台を超え、最上位グレードの選択率は9割超。50,000人のユーザーデータとして、辅助驾驶の試乗体験率99.9%、ADS Pro高度機能パッケージの開通率90%、辅助驾驶の活跃ユーザー比率96.66%が公表された。華境汽車は独立造車資質を取得している。</p><p><a href="https://auto.gasgoo.com/news/202612/19I70481590C107.shtml">元記事を読む</a></p>]]></description>
-    </item>
-    <item>
-      <title>[★★★★☆] 【L2】GACトヨタ、駐車支援ソフトの不具合でbZ3X 5万191台をリコール</title>
-      <link>https://cnevpost.com/2026/12/18/gac-toyota-recalls-bz3x-parking-assist-software/</link>
-      <guid isPermaLink="true">https://cnevpost.com/2026/12/18/gac-toyota-recalls-bz3x-parking-assist-software/</guid>
-      <pubDate>Fri, 18 Dec 2026 09:35:51 GMT</pubDate>
-      <category>CnEVPost</category>
-      <category>L2</category>
-      <description><![CDATA[<p><strong>CnEVPost</strong></p><p>GACトヨタは、2026年4月17日から11月20日に生産されたbZ3X 5万191台をリコールする。駐車支援システムの制御戦略に不備があり、駐車支援の終了時にパーキングブレーキが適切にかからない場合があるとされる。市場監督管理総局（SAMR）が発表した。対象車の多くはOTAによる無償のソフトウェア更新で修正され、OTA非対応車は販売店で対応する。</p><p><a href="https://cnevpost.com/2026/12/18/gac-toyota-recalls-bz3x-parking-assist-software/">元記事を読む</a></p>]]></description>
-    </item>
-    <item>
-      <title>[★★★★☆] 【L4】最大100トンの無人輸送車を手がける易成創新、シリーズCで2億元を調達</title>
-      <link>https://36kr.jp/505223/</link>
-      <guid isPermaLink="true">https://36kr.jp/505223/</guid>
-      <pubDate>Fri, 18 Dec 2026 00:30:21 GMT</pubDate>
-      <category>36Kr Japan</category>
-      <category>L4</category>
-      <description><![CDATA[<p><strong>36Kr Japan</strong></p><p>無人運転の商用車を手がける易成創新（eCHIEV）が、シリーズCで2億元を調達した。工業団地、倉庫、港湾、鉱山などの閉鎖・半閉鎖環境向けに、レベル4の自動運転技術を用いた無人輸送車を提供している。主力は積載量5〜10トン。最大積載量100トン・時速25kmの車両も開発した。年産約3000台の生産能力を1万台に引き上げる計画で、2027年7〜9月期に一部の工業団地で全工程の無人化システムの運用を始める予定。</p><p><a href="https://36kr.jp/505223/">元記事を読む</a></p>]]></description>
-    </item>
-    <item>
-      <title>[★★★★☆] 【L3】智己LS9 2.0が正式発売、31.98万元から</title>
-      <link>https://auto.gasgoo.com/news/202612/17I70481371C107.shtml</link>
-      <guid isPermaLink="true">https://auto.gasgoo.com/news/202612/17I70481371C107.shtml</guid>
-      <pubDate>Thu, 17 Dec 2026 14:48:18 GMT</pubDate>
-      <category>Gasgoo</category>
-      <category>L3</category>
-      <description><![CDATA[<p><strong>Gasgoo</strong></p><p>IM Motors（智己）のLS9 2.0が正式発売され、全系統の価格は31.98万元から。全系統に全線控シャシー、3基のセンサーによる知覚システム、Snapdragon SA8797とNVIDIA Thorの2チップを標準装備する。車頂には520ラインLiDARを搭載し、最遠300mを探知する。側方レーダーは16m以内の目標を捉える。運転支援はIM AD ZETAで、L3に向けて開発されている。増程方式で、CLTCのEV航続距離は402km、総航続距離は1508km。</p><p><a href="https://auto.gasgoo.com/news/202612/17I70481371C107.shtml">元記事を読む</a></p>]]></description>
-    </item>
-    <item>
-      <title>[★★★★☆] 【L2+】欧冶半導体、商用車大手からコックピットと運転支援を統合したチップ案件を獲得</title>
-      <link>https://auto.gasgoo.com/news/202612/17I70481310C601.shtml</link>
-      <guid isPermaLink="true">https://auto.gasgoo.com/news/202612/17I70481310C601.shtml</guid>
-      <pubDate>Thu, 17 Dec 2026 05:23:34 GMT</pubDate>
-      <category>Gasgoo</category>
-      <category>L2+</category>
-      <description><![CDATA[<p><strong>Gasgoo</strong></p><p>欧冶半導体のコックピット・運転支援一体型チップとソリューションが、ある商用車大手メーカーの案件に採用された。量産は2027年6月予定、ライフサイクル全体の搭載規模は数十万セットと見込まれる。構成は欧冶半導体のLQ560 V200シリーズと紫光展鋭のA7870。コックピットと運転支援を1システムに統合する。運転支援側はHNOA高速領航とAEB+AESを担う。顧客名、対象車種、量産スケジュールは未公開。</p><p><a href="https://auto.gasgoo.com/news/202612/17I70481310C601.shtml">元記事を読む</a></p>]]></description>
-    </item>
-    <item>
-      <title>[★★★☆☆] 【L2】上汽IM、LiDAR3基を搭載した更新版「LS9 EREV」を中国で発売</title>
-      <link>https://carnewschina.com/2026/12/18/updated-im-ls9-erev-suv-launched-in-china-from-47700-usd-with-three-lidars/</link>
-      <guid isPermaLink="true">https://carnewschina.com/2026/12/18/updated-im-ls9-erev-suv-launched-in-china-from-47700-usd-with-three-lidars/</guid>
-      <pubDate>Fri, 18 Dec 2026 04:37:27 GMT</pubDate>
-      <category>CarNewsChina</category>
-      <category>L2</category>
-      <description><![CDATA[<p><strong>CarNewsChina</strong></p><p>上汽IMモーターズが、更新版SUV「LS9 EREV」を中国で発売した。メーカー希望小売価格は33万9800〜38万9800元で、12月18日から2027年1月17日までの注文には2万元の現金割引が適用される。記事タイトルによると、LiDARを3基搭載する。1.5Lターボエンジンは発電専用。ホイールベースは3160mmで、従来型と変わらない。</p><p><a href="https://carnewschina.com/2026/12/18/updated-im-ls9-erev-suv-launched-in-china-from-47700-usd-with-three-lidars/">元記事を読む</a></p>]]></description>
     </item>
   </channel>
 </rss>
