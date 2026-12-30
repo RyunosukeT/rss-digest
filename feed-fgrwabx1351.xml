@@ -5,8 +5,26 @@
     <link>https://example.com/</link>
     <description>購読フィードをLLMで要約・翻訳し、興味順に並べ替えた個人用フィード</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 29 Dec 2026 22:45:24 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 22:44:51 GMT</lastBuildDate>
     <atom:link href="https://ryunosuket.github.io/rss-digest/feed-fgrwabx1351.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[★★★★☆] 【L4】天瞳威視と深業運営、物業分野でのL4自動運転の実装で戦略提携</title>
+      <link>https://auto.gasgoo.com/news/202612/29I70482379C601.shtml</link>
+      <guid isPermaLink="true">https://auto.gasgoo.com/news/202612/29I70482379C601.shtml</guid>
+      <pubDate>Tue, 29 Dec 2026 06:16:30 GMT</pubDate>
+      <category>Gasgoo</category>
+      <category>L4</category>
+      <description><![CDATA[<p><strong>Gasgoo</strong></p><p>天瞳威視（蘇州）と深業城市運営服務（深圳）は戦略提携を結んだ。無人清掃や無人接駁などの都市サービス場面で、L4自動運転技術を物業サービス分野に展開する。天瞳威視のL4ソリューションは無人バス、無人トラック、無人タクシー、無人清掃車の4分野で商用化済み。ソフトウェアアーキテクチャの跨プロジェクト再利用率は70%超で、L2〜L2+量産案件で検証した知覚・規制制御を移植する。住宅地、産業園区、景区、市政道路などでの展開を計画している。</p><p><a href="https://auto.gasgoo.com/news/202612/29I70482379C601.shtml">元記事を読む</a></p>]]></description>
+    </item>
+    <item>
+      <title>[★★★☆☆] 【L2】トヨタ、第13世代カローラを2027年に発表予定　量産モデルのスケール映像を公開</title>
+      <link>https://auto.gasgoo.com/news/202612/29I70482348C107.shtml</link>
+      <guid isPermaLink="true">https://auto.gasgoo.com/news/202612/29I70482348C107.shtml</guid>
+      <pubDate>Mon, 28 Dec 2026 23:30:25 GMT</pubDate>
+      <category>Gasgoo</category>
+      <category>L2</category>
+      <description><![CDATA[<p><strong>Gasgoo</strong></p><p>トヨタは「Toyota Director's Cut」動画で第13世代カローラのスケールモデルを公開した。ガソリン、ハイブリッド、PHEV、EVのマルチパワートレインに対応し、2027年に発表、2028年モデルとして発売される見込み。量産モデルは2025年のJapan Mobility Showのコンセプトカーのデザインを大部分維持している。屋根にはADAS（先進運転支援システム）用のLiDARを搭載する。ハイブリッドは新型1.5L四気筒エンジンとモーターを組み合わせ、約134馬力と報じられている。</p><p><a href="https://auto.gasgoo.com/news/202612/29I70482348C107.shtml">元記事を読む</a></p>]]></description>
+    </item>
     <item>
       <title>[★★★★★] 【L4】華能集団・XCMG、無人の電動鉱山トラックを300台に拡大 6分で電池交換</title>
       <link>https://carnewschina.com/2026/12/29/xcmg-300-cabless-electric-mining-trucks-inner-mongolia/</link>
@@ -528,24 +546,6 @@
       <category>Gasgoo</category>
       <category>L4</category>
       <description><![CDATA[<p><strong>Gasgoo</strong></p><p>Horizon Robotics（地平線）は2026年の技術生態大会で、L4級自動運転向けの超計算プラットフォーム「Journey 7P（征程7P）」を発表した。BPU黎曼アーキテクチャを備え、大規模モデルの運用を前提に設計された。車載チップは累計1700万個出荷、Journey 6系は40以上のブランドと協業している。長安启源Q06はJourney 6Pを搭載し、奇瑞风云T9LはJourney 6Pベースの舱驾一体方案を初搭載した。</p><p><a href="https://auto.gasgoo.com/news/202612/19I70481501C601.shtml">元記事を読む</a></p>]]></description>
-    </item>
-    <item>
-      <title>[★★★☆☆] 地平線・余凱：閉会の挨拶</title>
-      <link>https://www.leiphone.com/category/transportation/yVWTfvcYj6mOm2Uv.html</link>
-      <guid isPermaLink="true">https://www.leiphone.com/category/transportation/yVWTfvcYj6mOm2Uv.html</guid>
-      <pubDate>Sun, 20 Dec 2026 06:56:00 GMT</pubDate>
-      <category>雷峰网</category>
-      <category>その他</category>
-      <description><![CDATA[<p><strong>雷峰网</strong></p><p>地平線の余凱氏は技術生態大会の閉会挨拶で、物理AIの中で変わらないものとして、エッジ側の演算における消費電力、性能、コスト、安全性、プライバシーを挙げた。自動運転についても、ネットワークがなくても車両側の計算で走行できることが第一原理だとし、Waymoがサンフランシスコで停電により車両が停止した例を引いた。</p><p><a href="https://www.leiphone.com/category/transportation/yVWTfvcYj6mOm2Uv.html">元記事を読む</a></p>]]></description>
-    </item>
-    <item>
-      <title>[★★★☆☆] TSMCの羅鎮球：先端プロセスがAI時代のインテリジェント自動車の新たな歩みを支える</title>
-      <link>https://www.leiphone.com/category/transportation/Z12jJXY7K2c1V6FY.html</link>
-      <guid isPermaLink="true">https://www.leiphone.com/category/transportation/Z12jJXY7K2c1V6FY.html</guid>
-      <pubDate>Sun, 20 Dec 2026 06:38:00 GMT</pubDate>
-      <category>雷峰网</category>
-      <category>その他</category>
-      <description><![CDATA[<p><strong>雷峰网</strong></p><p>TSMC中国の羅鎮球総経理は地平線技術生態大会で、征程シリーズの年間出荷が500万個、そのうち中高級の運転支援チップが180万個で前年比5倍だと述べた。車載グレードのN7A、N5A、N4Aなどのプロセス状況を紹介し、2030年の半導体市場が1.5兆ドルに達するとの見通しを示した。</p><p><a href="https://www.leiphone.com/category/transportation/Z12jJXY7K2c1V6FY.html">元記事を読む</a></p><p>同じ話題の他の記事:</p><ul><li><a href="https://auto.gasgoo.com/news/202612/19I70481591C601.shtml">台积电罗镇球：N4A预计2026年底就绪</a>（Gasgoo）</li></ul>]]></description>
     </item>
   </channel>
 </rss>
