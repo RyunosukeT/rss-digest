@@ -5,8 +5,44 @@
     <link>https://example.com/</link>
     <description>購読フィードをLLMで要約・翻訳し、興味順に並べ替えた個人用フィード</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 31 Dec 2026 22:45:07 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 22:45:36 GMT</lastBuildDate>
     <atom:link href="https://ryunosuket.github.io/rss-digest/feed-fgrwabx1351.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[★★★★★] 【L2】中国の2027年自動車規制が施行、ドアハンドル・ワンペダル・L2システムなどを対象に</title>
+      <link>https://carnewschina.com/2027/01/01/chinas-2027-auto-rules-take-effect-covering-door-handles-one-pedal-driving-l2-systems-and-taxes/</link>
+      <guid isPermaLink="true">https://carnewschina.com/2027/01/01/chinas-2027-auto-rules-take-effect-covering-door-handles-one-pedal-driving-l2-systems-and-taxes/</guid>
+      <pubDate>Fri, 01 Jan 2027 16:23:00 GMT</pubDate>
+      <category>CarNewsChina</category>
+      <category>L2</category>
+      <description><![CDATA[<p><strong>CarNewsChina</strong></p><p>2027年1月1日から中国の自動車関連規制が施行された。強制規格GB 48001-2026は、ドアの外側・内側ハンドル（トランク除く）に対し、電源喪失や電子系故障時に工具なしで機械的に開けられることを求める。新型式認可申請は2027年1月1日から一部要件、2028年1月1日から隠し式ハンドルを含む全要件、既存認可車は2029年1月1日までに適合となる。制動や運転支援（L2システム）の安全要件も強化される。対象は乗用車と軽商用車。</p><p><a href="https://carnewschina.com/2027/01/01/chinas-2027-auto-rules-take-effect-covering-door-handles-one-pedal-driving-l2-systems-and-taxes/">元記事を読む</a></p>]]></description>
+    </item>
+    <item>
+      <title>[★★★★☆] 【L2+】ボッシュ中国、智能駆控の売上が過去最高に 自社開発の運転支援がヨーロッパで量産</title>
+      <link>https://auto.gasgoo.com/news/202612/31I70482565C601.shtml</link>
+      <guid isPermaLink="true">https://auto.gasgoo.com/news/202612/31I70482565C601.shtml</guid>
+      <pubDate>Thu, 31 Dec 2026 05:09:22 GMT</pubDate>
+      <category>Gasgoo</category>
+      <category>L2+</category>
+      <description><![CDATA[<p><strong>Gasgoo</strong></p><p>ボッシュ智能駆控中国区の呉永橋総裁によると、2026年の中国区売上高は前年比8%増で過去最高を記録した。新規案件の獲得額は年間目標の145%に達した。全スタック自社開発の高度運転支援ソリューションが、ヨーロッパ市場で量産された。ADASセンサーは千万単位の受注を獲得し、新世代スマートカメラが初めて量産された。エンドツーエンドの運転支援モデルは、ドイツで約400時間のデータで道路試験を実施したという。</p><p><a href="https://auto.gasgoo.com/news/202612/31I70482565C601.shtml">元記事を読む</a></p>]]></description>
+    </item>
+    <item>
+      <title>[★★★☆☆] 【L4】テスラ、ベルリン近郊工場の拡張を推進 Cybercab生産に約30億ユーロ投資</title>
+      <link>https://auto.gasgoo.com/news/202612/31I70482626C601.shtml</link>
+      <guid isPermaLink="true">https://auto.gasgoo.com/news/202612/31I70482626C601.shtml</guid>
+      <pubDate>Thu, 31 Dec 2026 15:13:31 GMT</pubDate>
+      <category>Gasgoo</category>
+      <category>L4</category>
+      <description><![CDATA[<p><strong>Gasgoo</strong></p><p>テスラはドイツのグリューンハイデ工場拡張計画の第2段階部分許可と早期着工許可を、ブランデンブルク州環境局に申請した。総投資額は約30億ユーロで、新工場では無人の自動運転タクシーCybercabを生産する。年間最大100万台の生産を計画し、2027年上半期に建設開始、2029年に生産開始を予定する。新工場の生産面積は既存主工場の約2.5倍で、電力需要は約200MW増える。</p><p><a href="https://auto.gasgoo.com/news/202612/31I70482626C601.shtml">元記事を読む</a></p>]]></description>
+    </item>
+    <item>
+      <title>[★★★☆☆] 14ドルの基板で、テスラの安全機構を回避 オープンソース「Tesla Mod」が示す脅威</title>
+      <link>https://auto.gasgoo.com/news/202612/31I70482465C601.shtml</link>
+      <guid isPermaLink="true">https://auto.gasgoo.com/news/202612/31I70482465C601.shtml</guid>
+      <pubDate>Thu, 31 Dec 2026 03:03:45 GMT</pubDate>
+      <category>Gasgoo</category>
+      <category>その他</category>
+      <description><![CDATA[<p><strong>Gasgoo</strong></p><p>14ドルの開発ボードとGitHub上の公開プログラムを組み合わせたオープンソースプロジェクト「Tesla Mod」は、車載インターフェースを通じてステアリングのトルク変化を模擬する。これによりシステムに運転者が手を添えていると誤認させ、一部の警告を抑制できるという。記事はAI支援による攻撃の増加や、スマホアプリ経由のアカウント異常事例にも言及している。理想汽車のアカウント改ざん事例も紹介された。</p><p><a href="https://auto.gasgoo.com/news/202612/31I70482465C601.shtml">元記事を読む</a></p>]]></description>
+    </item>
     <item>
       <title>[★★★★★] 【L2+】運転支援システムの初の強制国家標準、2027年1月1日施行</title>
       <link>https://auto.gasgoo.com/news/202612/30I70482503C601.shtml</link>
@@ -510,42 +546,6 @@
       <category>雷峰网</category>
       <category>L2+</category>
       <description><![CDATA[<p><strong>雷峰网</strong></p><p>長安汽車は地平線のJ6PとJ6Mを基盤に、自社開発の「天枢領航」の「Ultra」と「Pro」を量産開始した。Ultraは車庫入れから車庫入れ、交互領航など全機能を備え、ProはJ6Mで10万元級に展開し、都市領航や記憶泊車にも対応する。両者は啓源Q06などに搭載され、ユーザーの98.4%が天枢領航を選択したという。</p><p><a href="https://www.leiphone.com/category/transportation/4OVxQhTy1jdJ3tkn.html">元記事を読む</a></p>]]></description>
-    </item>
-    <item>
-      <title>[★★★★☆] 【L2】Bosch陳大宇：グローバルな視点で中国のインテリジェント運転支援をより広い市場へ</title>
-      <link>https://www.leiphone.com/category/transportation/tFLzc2amSPA7oExU.html</link>
-      <guid isPermaLink="true">https://www.leiphone.com/category/transportation/tFLzc2amSPA7oExU.html</guid>
-      <pubDate>Sun, 20 Dec 2026 07:30:00 GMT</pubDate>
-      <category>雷峰网</category>
-      <category>L2</category>
-      <description><![CDATA[<p><strong>雷峰网</strong></p><p>Boschの陳大宇氏は地平線技術生態大会で、中国の運転支援の現状を説明した。L2運転支援の普及率は2023年の30%から70%に、高度な運転支援は9%から35%に上昇したという。海外展開には量産能力、グローバルな認証、サプライチェーン、現地化が必要だとし、EUのAI Actや機能安全などの規制対応の重要性を強調した。</p><p><a href="https://www.leiphone.com/category/transportation/tFLzc2amSPA7oExU.html">元記事を読む</a></p>]]></description>
-    </item>
-    <item>
-      <title>[★★★★☆] 【L2+】車両インテリジェンスの次の一歩を議論、物理AIの新領域を探る　第2回地平線技術生態大会が開催</title>
-      <link>https://www.leiphone.com/category/transportation/cD5pR2cu2l5zBB5Q.html</link>
-      <guid isPermaLink="true">https://www.leiphone.com/category/transportation/cD5pR2cu2l5zBB5Q.html</guid>
-      <pubDate>Sun, 20 Dec 2026 06:53:00 GMT</pubDate>
-      <category>雷峰网</category>
-      <category>L2+</category>
-      <description><![CDATA[<p><strong>雷峰网</strong></p><p>12月18〜19日、深圳で第2回地平線技術生態大会が開かれた。余凯氏は、L4自動運転向けの超級計算プラットフォーム「征程7P」、物理AIネイティブの計算アーキテクチャ「BPU黎曼」、次世代基盤モデル「HSD」、車両用OS「咖咖虾KKClaw」などを紹介した。星空チップの量産進展や征程シリーズの出荷量も公表された。</p><p><a href="https://www.leiphone.com/category/transportation/cD5pR2cu2l5zBB5Q.html">元記事を読む</a></p>]]></description>
-    </item>
-    <item>
-      <title>[★★★★☆] 【L2】ラウンドテーブル：グローバルなエコシステムをつなぎ、インテリジェント運転支援の海外展開の原動力を生む</title>
-      <link>https://www.leiphone.com/category/transportation/XipkjPWiRCpDOG4B.html</link>
-      <guid isPermaLink="true">https://www.leiphone.com/category/transportation/XipkjPWiRCpDOG4B.html</guid>
-      <pubDate>Sun, 20 Dec 2026 06:46:00 GMT</pubDate>
-      <category>雷峰网</category>
-      <category>L2</category>
-      <description><![CDATA[<p><strong>雷峰网</strong></p><p>同済大学の朱西産教授が司会を務め、上汽国際、iCAR、福瑞泰克、マグナ・エレクトロニクス中国、地平線などの登壇者が、中国の運転支援の海外展開を議論した。中国の乗用車の国内販売は今年20%超減少した一方、海外は1100〜1160万台に増える見通しで、EUのECE R171などの規制や東南アジアでの評価結果にも言及された。</p><p><a href="https://www.leiphone.com/category/transportation/XipkjPWiRCpDOG4B.html">元記事を読む</a></p>]]></description>
-    </item>
-    <item>
-      <title>[★★★★☆] 【L2+】neueHCT・厉飚：汎用的なインテリジェント移動基盤で、世界の移動を支える</title>
-      <link>https://www.leiphone.com/category/transportation/onOwXpFDS4XpfV0I.html</link>
-      <guid isPermaLink="true">https://www.leiphone.com/category/transportation/onOwXpFDS4XpfV0I.html</guid>
-      <pubDate>Sun, 20 Dec 2026 03:54:00 GMT</pubDate>
-      <category>雷峰网</category>
-      <category>L2+</category>
-      <description><![CDATA[<p><strong>雷峰网</strong></p><p>智駕新程neueHCTは、HCT Astraの一段式アーキテクチャを紹介した。征程6M1個で128TOPSの演算性能を実現し、200〜500TOPSの製品に匹敵するとした。長城汽車と連携し、2025年9月から長城大狗やH6Lのハイブリッド版と燃油版に全場景の都市領航を展開したと述べた。</p><p><a href="https://www.leiphone.com/category/transportation/onOwXpFDS4XpfV0I.html">元記事を読む</a></p>]]></description>
     </item>
   </channel>
 </rss>
